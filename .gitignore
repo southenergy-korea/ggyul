@@ -1,0 +1,15 @@
+# 사이트에 올라가는 파일만 남기고 전부 제외
+/*
+!/.gitignore
+!/index.html
+!/polls.json
+!/favicon.svg
+!/og.png
+!/og-party.png
+!/robots.txt
+!/sitemap.xml
+!/llms.txt
+!/party/
+!/issues/
+!/method/
+!/embed/
