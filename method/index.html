@@ -110,6 +110,23 @@ h2{font-size:20px;font-weight:900;letter-spacing:-.5px;margin:44px 0 4px}
 /* 퍼가기(iframe)용 화면 */
 body.embed header,body.embed footer,body.embed .sum,body.embed .opts,body.embed .pickbox,body.embed .legend~*:not(.credit),body.embed .tip .lst{display:none!important}
 body.embed main{padding-top:4px}body.embed h1{font-size:20px;margin:8px 0 2px}body.embed .hint,body.embed .seg[data-k=mode]{display:none!important}body.embed .big{margin:10px 0 4px}body.embed .big>div{padding:6px 10px 6px 0}body.embed .big .v{font-size:clamp(19px,8.4vw,30px);letter-spacing:-1px}body.embed .ctrl{margin:8px 0 0}body.embed .legend{margin-top:6px}
+/* 퍼가기 창이 낮을 때(카페·커뮤니티가 iframe 높이를 줄인 경우): 머리글을 줄이고 그래프를 창 높이에 맞춤 */
+@media (max-height:560px){
+body.embed main{padding-top:0}body.embed .view{padding-bottom:2px}
+body.embed h1{font-size:15px!important;margin:4px 0 0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;letter-spacing:-.5px}
+body.embed .meta{font-size:11px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+body.embed .big{margin:4px 0 0;flex-wrap:nowrap}
+body.embed .big>div{padding:2px 6px 3px 0}body.embed .big>div+div{padding-left:8px}
+body.embed .big .k{font-size:10.5px}body.embed .big .v{font-size:20px!important;letter-spacing:-.5px}body.embed .big .d{display:none}
+body.embed .ctrl{margin:4px 0 0}body.embed .seg{padding:2px}body.embed .seg button{font-size:11.5px;padding:3px 8px}
+body.embed .legend{display:none}
+body.embed .credit{margin:2px 0 0;font-size:11px}body.embed .credit span{display:none}
+body.embed .chart .tip{display:none!important}
+}
+@media (max-height:360px){
+body.embed .meta,body.embed .ctrl{display:none!important}
+body.embed .big>div{display:flex;align-items:baseline;gap:5px}
+}
 .credit{display:flex;justify-content:space-between;align-items:center;font-size:12px;color:var(--ink3);margin:10px 0 8px}
 .credit a{color:var(--ink);font-weight:900;text-decoration:none}.credit a b{color:var(--ap)}
 .legend{display:flex;flex-wrap:wrap;gap:6px 22px;font-size:12.5px;color:var(--ink2);margin-top:12px}
@@ -323,7 +340,7 @@ function init(d){
   window.addEventListener("popstate",e=>go((e.state&&e.state.v)||document.body.dataset.page||"approval",false));
   if(location.hash&&VIEWS.includes(location.hash.slice(1))){try{history.replaceState({v:CUR},"",urlOf(CUR));}catch(e){}}
   route();
-  let w=innerWidth; window.addEventListener("resize",debounce(()=>{if(innerWidth!==w){w=innerWidth;renderCurrent();}},150));
+  let w=innerWidth,h=innerHeight; const EMB=document.body.classList.contains("embed"); window.addEventListener("resize",debounce(()=>{if(innerWidth!==w||(EMB&&innerHeight!==h)){w=innerWidth;h=innerHeight;renderCurrent();}},150));
 }
 const VIEWS=["approval","party","issues","method"], ROOT=document.body.dataset.root||"";
 const TITLES=/*TITLES*/{"approval": "지지율닷컴: 대한민국의 모든 여론조사 결과를 확인해보세요", "party": "정당 지지율: 민주당·국민의힘 최신 여론조사 평균 | 지지율닷컴", "issues": "이슈 여론조사: 최근 쟁점별 찬반 여론 모음 | 지지율닷컴", "method": "방법론: 지지율 평균은 이렇게 계산합니다 | 지지율닷컴"}/*_*/;
@@ -371,10 +388,19 @@ function weights(list){ // 최신 평균에서의 상대 가중치
 const valAt=(arr,t)=>{if(!arr.length)return null;const i=d3.bisector(d=>d.t).center(arr,t);return arr[i];};
 const ago=(arr,days)=>arr.length?valAt(arr,new Date(+arr[arr.length-1].t-days*DAY)):null;
 
+/* 퍼가기(iframe) 화면에서는 그래프 높이를 창 높이에 맞춰, 스크롤 없이 한 화면에 다 보이게 */
+function fitH(el,def){
+  if(!document.body.classList.contains("embed"))return def;
+  let below=8;
+  for(let e=el.nextElementSibling;e;e=e.nextElementSibling){if(e.offsetHeight){const c=getComputedStyle(e);below+=e.offsetHeight+parseFloat(c.marginTop)+parseFloat(c.marginBottom);}}
+  const sec=el.closest("section"); if(sec)below+=parseFloat(getComputedStyle(sec).paddingBottom)||0;
+  const top=el.getBoundingClientRect().top+scrollY;
+  return Math.round(Math.max(110,Math.min(def,innerHeight-top-below)));
+}
 /* ---------------- generic trend chart ---------------- */
 function trendChart(hostId,{list,allList,series,range,yFmt,zeroLine,events,tipHTML}){
   const host=d3.select("#"+hostId); host.selectAll("*").remove();
-  const W=host.node().clientWidth, mob=W<560, H=mob?300:400, m={t:20,r:(series.length>2)?(mob?84:96):(mob?78:92),b:28,l:mob?30:38};
+  const W=host.node().clientWidth, mob=W<560, H=fitH(host.node(),mob?300:400), m={t:20,r:(series.length>2)?(mob?84:96):(mob?78:92),b:28,l:mob?30:38};
   const tmax=d3.max(allList,p=>p.mid), tmin=range==="all"?d3.min(allList,p=>p.s):new Date(+tmax-range*DAY);
   const x=d3.scaleTime().domain([tmin,new Date(+tmax+2*DAY)]).range([m.l,W-m.r]);
   const vis=list.filter(p=>p.mid>=tmin);
@@ -692,7 +718,7 @@ function renderIssues(){
     const v=document.body.dataset.page, sec=document.getElementById("v-"+v);
     const c=document.createElement("div"); c.className="credit";
     c.innerHTML=`<span>여론조사 평균 · 매일 업데이트</span><a href="${SITE+PATH[v]}" target="_blank" rel="noopener">지지율<b>닷컴</b>에서 자세히 보기 →</a>`;
-    sec.querySelector(".legend").after(c);
+    sec.querySelector(".legend").after(c); if(typeof renderCurrent==="function")try{renderCurrent();}catch(e){}
     document.querySelectorAll("a[data-v]").forEach(a=>a.setAttribute("target","_blank"));
     return;
   }
