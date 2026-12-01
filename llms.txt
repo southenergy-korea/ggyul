@@ -9,6 +9,8 @@
   - https://ggyul.com/ 대통령 국정수행 지지율 평균, 집단별 지지율, 조사기관별 차이, 전체 조사 목록
   - https://ggyul.com/party/ 정당 지지율 평균과 추이, 양당 격차
   - https://ggyul.com/issues/ 이슈 여론: 여심위에 등록된 전국 여론조사의 쟁점 문항(찬반·평가·인물 적합도 등) 결과를 조사별로 최신순 정리, 매일 갱신
+  - https://ggyul.com/issues/all/ 쟁점별 여론조사 목록. 각 쟁점 페이지(예: https://ggyul.com/issues/조희대-대법원장-탄핵/)는 같은 쟁점을 다룬 조사를 기관별로 모아 비교
+  - https://ggyul.com/pollster/ 조사기관별 페이지(예: https://ggyul.com/pollster/한국갤럽/): 기관별 최신 결과, 국정평가·정당 지지도 추이, 쟁점 문항
   - https://ggyul.com/method/ 수집 범위와 평균 계산 방법
 - 원자료: https://ggyul.com/polls.json (조사별 수치, 조사기관, 기간, 표본, 방식)
 - 문의: contact@ggyul.com
