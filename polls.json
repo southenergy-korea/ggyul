@@ -81715,6 +81715,1553 @@
      "value": 62
     }
    ]
+  },
+  {
+   "topic": "사법·정치",
+   "question": "12·3 비상계엄 선포, 내란 해당 여부",
+   "pollster": "피앰아이",
+   "start": "2026-11-23",
+   "end": "2026-11-26",
+   "n": 1005,
+   "method": "인터넷조사",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19643",
+   "nttId": "19643",
+   "results": [
+    {
+     "label": "해당한다",
+     "value": 59.9
+    },
+    {
+     "label": "해당하지 않는다",
+     "value": 23.9
+    },
+    {
+     "label": "모름·무응답",
+     "value": 16.2
+    }
+   ]
+  },
+  {
+   "topic": "사법·정치",
+   "question": "계엄 관련 재판 진행 속도",
+   "pollster": "피앰아이",
+   "start": "2026-11-23",
+   "end": "2026-11-26",
+   "n": 1005,
+   "method": "인터넷조사",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19643",
+   "nttId": "19643",
+   "results": [
+    {
+     "label": "빠르다(계)",
+     "value": 15.5
+    },
+    {
+     "label": "적절하다",
+     "value": 19.0
+    },
+    {
+     "label": "느리다(계)",
+     "value": 53.0
+    },
+    {
+     "label": "모름·무응답",
+     "value": 12.5
+    }
+   ]
+  },
+  {
+   "topic": "사법·정치",
+   "question": "계엄 관련자 법원 판결 평가",
+   "pollster": "피앰아이",
+   "start": "2026-11-23",
+   "end": "2026-11-26",
+   "n": 1005,
+   "method": "인터넷조사",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19643",
+   "nttId": "19643",
+   "results": [
+    {
+     "label": "처벌 수위 낮아 부적절",
+     "value": 43.3
+    },
+    {
+     "label": "적절한 판결",
+     "value": 23.7
+    },
+    {
+     "label": "무죄·더 가벼운 처벌 필요",
+     "value": 16.9
+    },
+    {
+     "label": "모름·무응답",
+     "value": 16.2
+    }
+   ]
+  },
+  {
+   "topic": "사법·정치",
+   "question": "조희대 사법부 신뢰도",
+   "pollster": "피앰아이",
+   "start": "2026-11-23",
+   "end": "2026-11-26",
+   "n": 1005,
+   "method": "인터넷조사",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19643",
+   "nttId": "19643",
+   "results": [
+    {
+     "label": "신뢰(계)",
+     "value": 29.9
+    },
+    {
+     "label": "불신(계)",
+     "value": 51.6
+    },
+    {
+     "label": "모름·무응답",
+     "value": 18.5
+    }
+   ]
+  },
+  {
+   "topic": "사법·정치",
+   "question": "조희대 대법원장 탄핵 추진",
+   "pollster": "피앰아이",
+   "start": "2026-11-23",
+   "end": "2026-11-26",
+   "n": 1005,
+   "method": "인터넷조사",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19643",
+   "nttId": "19643",
+   "results": [
+    {
+     "label": "찬성(계)",
+     "value": 39.0
+    },
+    {
+     "label": "반대(계)",
+     "value": 38.5
+    },
+    {
+     "label": "모름·무응답",
+     "value": 22.5
+    }
+   ]
+  },
+  {
+   "topic": "사법·정치",
+   "question": "계엄 가담 군인 책임 방식",
+   "pollster": "피앰아이",
+   "start": "2026-11-23",
+   "end": "2026-11-26",
+   "n": 1005,
+   "method": "인터넷조사",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19643",
+   "nttId": "19643",
+   "results": [
+    {
+     "label": "위법성 인식 무관 형사책임",
+     "value": 23.5
+    },
+    {
+     "label": "가담 정도 따라 처벌·징계",
+     "value": 24.9
+    },
+    {
+     "label": "내부 징계만",
+     "value": 16.7
+    },
+    {
+     "label": "모두 불필요",
+     "value": 16.9
+    },
+    {
+     "label": "모름·무응답",
+     "value": 17.9
+    }
+   ]
+  },
+  {
+   "topic": "사법·정치",
+   "question": "계엄 관여 군·경 업무 복귀",
+   "pollster": "피앰아이",
+   "start": "2026-11-23",
+   "end": "2026-11-26",
+   "n": 1005,
+   "method": "인터넷조사",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19643",
+   "nttId": "19643",
+   "results": [
+    {
+     "label": "적절하다",
+     "value": 21.9
+    },
+    {
+     "label": "별도 심사 필요",
+     "value": 31.0
+    },
+    {
+     "label": "적절하지 않다",
+     "value": 31.6
+    },
+    {
+     "label": "모름·무응답",
+     "value": 15.5
+    }
+   ]
+  },
+  {
+   "topic": "정당",
+   "question": "국민의힘 지도부, 내란과 절연 안 한 행보",
+   "pollster": "피앰아이",
+   "start": "2026-11-23",
+   "end": "2026-11-26",
+   "n": 1005,
+   "method": "인터넷조사",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19643",
+   "nttId": "19643",
+   "results": [
+    {
+     "label": "문제 있다",
+     "value": 61.8
+    },
+    {
+     "label": "문제 없다",
+     "value": 17.1
+    },
+    {
+     "label": "모름·무응답",
+     "value": 21.1
+    }
+   ]
+  },
+  {
+   "topic": "정당",
+   "question": "민주당 지도부, 당내 계파 갈등 대응",
+   "pollster": "피앰아이",
+   "start": "2026-11-23",
+   "end": "2026-11-26",
+   "n": 1005,
+   "method": "인터넷조사",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19643",
+   "nttId": "19643",
+   "results": [
+    {
+     "label": "문제 있다",
+     "value": 67.5
+    },
+    {
+     "label": "문제 없다",
+     "value": 10.7
+    },
+    {
+     "label": "모름·무응답",
+     "value": 21.9
+    }
+   ]
+  },
+  {
+   "topic": "선거·인물",
+   "question": "계엄 옹호 인사 공천·당선",
+   "pollster": "피앰아이",
+   "start": "2026-11-23",
+   "end": "2026-11-26",
+   "n": 1005,
+   "method": "인터넷조사",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19643",
+   "nttId": "19643",
+   "results": [
+    {
+     "label": "문제 안 됨(계)",
+     "value": 24.7
+    },
+    {
+     "label": "문제 됨(계)",
+     "value": 57.3
+    },
+    {
+     "label": "모름·무응답",
+     "value": 18.0
+    }
+   ]
+  },
+  {
+   "topic": "사회",
+   "question": "계엄 옹호 주장 확산 우려",
+   "pollster": "피앰아이",
+   "start": "2026-11-23",
+   "end": "2026-11-26",
+   "n": 1005,
+   "method": "인터넷조사",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19643",
+   "nttId": "19643",
+   "results": [
+    {
+     "label": "우려된다(계)",
+     "value": 51.3
+    },
+    {
+     "label": "우려되지 않는다(계)",
+     "value": 30.3
+    },
+    {
+     "label": "모름·무응답",
+     "value": 18.5
+    }
+   ]
+  },
+  {
+   "topic": "사법·정치",
+   "question": "12·3 계엄 관련 단죄 충분한가",
+   "pollster": "피앰아이",
+   "start": "2026-11-23",
+   "end": "2026-11-26",
+   "n": 1005,
+   "method": "인터넷조사",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19643",
+   "nttId": "19643",
+   "results": [
+    {
+     "label": "그렇다(계)",
+     "value": 27.4
+    },
+    {
+     "label": "그렇지 않다(계)",
+     "value": 51.2
+    },
+    {
+     "label": "모름·무응답",
+     "value": 21.4
+    }
+   ]
+  },
+  {
+   "topic": "정당",
+   "question": "김민석 민주당 대표 기대감",
+   "pollster": "여론조사꽃 (전화면접)",
+   "start": "2026-11-27",
+   "end": "2026-11-28",
+   "n": 1004,
+   "method": "전화면접",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19647",
+   "nttId": "19647",
+   "results": [
+    {
+     "label": "기대한다(계)",
+     "value": 29.2
+    },
+    {
+     "label": "기대하지 않는다(계)",
+     "value": 67.7
+    },
+    {
+     "label": "모름·무응답",
+     "value": 3.1
+    }
+   ]
+  },
+  {
+   "topic": "외교·안보",
+   "question": "외교 정책 방향",
+   "pollster": "여론조사꽃 (전화면접)",
+   "start": "2026-11-27",
+   "end": "2026-11-28",
+   "n": 1004,
+   "method": "전화면접",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19647",
+   "nttId": "19647",
+   "results": [
+    {
+     "label": "자주 균형 외교",
+     "value": 63.6
+    },
+    {
+     "label": "미국 중심 외교",
+     "value": 31.4
+    },
+    {
+     "label": "모름·무응답",
+     "value": 5.0
+    }
+   ]
+  },
+  {
+   "topic": "경제",
+   "question": "증시 변동성 완화 정부 조치 필요",
+   "pollster": "여론조사꽃 (전화면접)",
+   "start": "2026-11-27",
+   "end": "2026-11-28",
+   "n": 1004,
+   "method": "전화면접",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19647",
+   "nttId": "19647",
+   "results": [
+    {
+     "label": "공감(계)",
+     "value": 63.6
+    },
+    {
+     "label": "비공감(계)",
+     "value": 32.5
+    },
+    {
+     "label": "모름·무응답",
+     "value": 3.9
+    }
+   ]
+  },
+  {
+   "topic": "부동산",
+   "question": "부동산 시장 전망",
+   "pollster": "여론조사꽃 (전화면접)",
+   "start": "2026-11-27",
+   "end": "2026-11-28",
+   "n": 1004,
+   "method": "전화면접",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19647",
+   "nttId": "19647",
+   "results": [
+    {
+     "label": "집값 안정될 것",
+     "value": 25.3
+    },
+    {
+     "label": "집값 불안 이어질 것",
+     "value": 71.9
+    },
+    {
+     "label": "모름·무응답",
+     "value": 2.8
+    }
+   ]
+  },
+  {
+   "topic": "사회",
+   "question": "12월 3일 '국민주권의 날' 지정",
+   "pollster": "여론조사꽃 (전화면접)",
+   "start": "2026-11-27",
+   "end": "2026-11-28",
+   "n": 1004,
+   "method": "전화면접",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19647",
+   "nttId": "19647",
+   "results": [
+    {
+     "label": "긍정(계)",
+     "value": 56.3
+    },
+    {
+     "label": "부정(계)",
+     "value": 40.4
+    },
+    {
+     "label": "모름·무응답",
+     "value": 3.3
+    }
+   ]
+  },
+  {
+   "topic": "사법·정치",
+   "question": "조희대 대법원장 탄핵",
+   "pollster": "여론조사꽃 (전화면접)",
+   "start": "2026-11-27",
+   "end": "2026-11-28",
+   "n": 1004,
+   "method": "전화면접",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19647",
+   "nttId": "19647",
+   "results": [
+    {
+     "label": "찬성",
+     "value": 42.7
+    },
+    {
+     "label": "반대",
+     "value": 47.3
+    },
+    {
+     "label": "모름·무응답",
+     "value": 10.0
+    }
+   ]
+  },
+  {
+   "topic": "정당",
+   "question": "김민석 민주당 대표 기대감",
+   "pollster": "여론조사꽃 (ARS)",
+   "start": "2026-11-27",
+   "end": "2026-11-28",
+   "n": 1008,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19648",
+   "nttId": "19648",
+   "results": [
+    {
+     "label": "기대한다(계)",
+     "value": 26.3
+    },
+    {
+     "label": "기대하지 않는다(계)",
+     "value": 71.2
+    },
+    {
+     "label": "모름·무응답",
+     "value": 2.5
+    }
+   ]
+  },
+  {
+   "topic": "외교·안보",
+   "question": "외교 정책 방향",
+   "pollster": "여론조사꽃 (ARS)",
+   "start": "2026-11-27",
+   "end": "2026-11-28",
+   "n": 1008,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19648",
+   "nttId": "19648",
+   "results": [
+    {
+     "label": "자주 균형 외교",
+     "value": 51.5
+    },
+    {
+     "label": "미국 중심 외교",
+     "value": 36.1
+    },
+    {
+     "label": "모름·무응답",
+     "value": 12.5
+    }
+   ]
+  },
+  {
+   "topic": "경제",
+   "question": "증시 변동성 완화 정부 조치 필요",
+   "pollster": "여론조사꽃 (ARS)",
+   "start": "2026-11-27",
+   "end": "2026-11-28",
+   "n": 1008,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19648",
+   "nttId": "19648",
+   "results": [
+    {
+     "label": "공감(계)",
+     "value": 57.6
+    },
+    {
+     "label": "비공감(계)",
+     "value": 35.9
+    },
+    {
+     "label": "모름·무응답",
+     "value": 6.5
+    }
+   ]
+  },
+  {
+   "topic": "부동산",
+   "question": "부동산 시장 전망",
+   "pollster": "여론조사꽃 (ARS)",
+   "start": "2026-11-27",
+   "end": "2026-11-28",
+   "n": 1008,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19648",
+   "nttId": "19648",
+   "results": [
+    {
+     "label": "집값 안정될 것",
+     "value": 25.8
+    },
+    {
+     "label": "집값 불안 이어질 것",
+     "value": 61.1
+    },
+    {
+     "label": "모름·무응답",
+     "value": 13.1
+    }
+   ]
+  },
+  {
+   "topic": "사회",
+   "question": "12월 3일 '국민주권의 날' 지정",
+   "pollster": "여론조사꽃 (ARS)",
+   "start": "2026-11-27",
+   "end": "2026-11-28",
+   "n": 1008,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19648",
+   "nttId": "19648",
+   "results": [
+    {
+     "label": "긍정(계)",
+     "value": 50.2
+    },
+    {
+     "label": "부정(계)",
+     "value": 45.2
+    },
+    {
+     "label": "모름·무응답",
+     "value": 4.5
+    }
+   ]
+  },
+  {
+   "topic": "사법·정치",
+   "question": "조희대 대법원장 탄핵",
+   "pollster": "여론조사꽃 (ARS)",
+   "start": "2026-11-27",
+   "end": "2026-11-28",
+   "n": 1008,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19648",
+   "nttId": "19648",
+   "results": [
+    {
+     "label": "찬성",
+     "value": 43.1
+    },
+    {
+     "label": "반대",
+     "value": 47.7
+    },
+    {
+     "label": "모름·무응답",
+     "value": 9.1
+    }
+   ]
+  },
+  {
+   "topic": "선거·인물",
+   "question": "차기 대통령 적합도",
+   "pollster": "비전코리아",
+   "start": "2026-11-29",
+   "end": "2026-11-30",
+   "n": 1021,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19649",
+   "nttId": "19649",
+   "results": [
+    {
+     "label": "오세훈",
+     "value": 18.2
+    },
+    {
+     "label": "한동훈",
+     "value": 14.8
+    },
+    {
+     "label": "장동혁",
+     "value": 13.2
+    },
+    {
+     "label": "김민석",
+     "value": 10.4
+    },
+    {
+     "label": "조국",
+     "value": 8.3
+    },
+    {
+     "label": "송영길",
+     "value": 6.1
+    },
+    {
+     "label": "그 외",
+     "value": 17.1
+    },
+    {
+     "label": "없음",
+     "value": 8.7
+    },
+    {
+     "label": "모름·무응답",
+     "value": 3.3
+    }
+   ],
+   "note": "그 외 = 정청래 5.2 + 이진숙 4.4 + 이준석 3.0 + 추미애 2.2 + 다른 인물 2.3"
+  },
+  {
+   "topic": "사법·정치",
+   "question": "12·3 비상계엄, 내란 해당 여부",
+   "pollster": "비전코리아",
+   "start": "2026-11-29",
+   "end": "2026-11-30",
+   "n": 1021,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19649",
+   "nttId": "19649",
+   "results": [
+    {
+     "label": "해당한다",
+     "value": 48.7
+    },
+    {
+     "label": "해당하지 않는다",
+     "value": 45.2
+    },
+    {
+     "label": "모름·무응답",
+     "value": 6.2
+    }
+   ]
+  },
+  {
+   "topic": "국정운영",
+   "question": "강금실 국정원장 후보자 지명",
+   "pollster": "비전코리아",
+   "start": "2026-11-29",
+   "end": "2026-11-30",
+   "n": 1021,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19649",
+   "nttId": "19649",
+   "results": [
+    {
+     "label": "적절(계)",
+     "value": 32.8
+    },
+    {
+     "label": "부적절(계)",
+     "value": 58.7
+    },
+    {
+     "label": "모름·무응답",
+     "value": 8.5
+    }
+   ]
+  },
+  {
+   "topic": "사회",
+   "question": "AI 시험 부정행위 공정성 훼손 심각성",
+   "pollster": "비전코리아",
+   "start": "2026-11-29",
+   "end": "2026-11-30",
+   "n": 1021,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19649",
+   "nttId": "19649",
+   "results": [
+    {
+     "label": "심각하다(계)",
+     "value": 93.8
+    },
+    {
+     "label": "심각하지 않다(계)",
+     "value": 3.7
+    },
+    {
+     "label": "모름·무응답",
+     "value": 2.5
+    }
+   ]
+  },
+  {
+   "topic": "사법·정치",
+   "question": "조희대 대법원장 탄핵",
+   "pollster": "여론조사공정",
+   "start": "2026-11-29",
+   "end": "2026-11-30",
+   "n": 1003,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19650",
+   "nttId": "19650",
+   "results": [
+    {
+     "label": "반대",
+     "value": 58.3
+    },
+    {
+     "label": "찬성",
+     "value": 34.4
+    },
+    {
+     "label": "모름·무응답",
+     "value": 7.4
+    }
+   ]
+  },
+  {
+   "topic": "외교·안보",
+   "question": "국가보안법 유지 vs 폐지",
+   "pollster": "여론조사공정",
+   "start": "2026-11-29",
+   "end": "2026-11-30",
+   "n": 1003,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19650",
+   "nttId": "19650",
+   "results": [
+    {
+     "label": "유지",
+     "value": 58.7
+    },
+    {
+     "label": "폐지",
+     "value": 20.7
+    },
+    {
+     "label": "모름·무응답",
+     "value": 20.6
+    }
+   ]
+  },
+  {
+   "topic": "국정운영",
+   "question": "국보법 폐지 주장 인물의 국정원장 기용",
+   "pollster": "여론조사공정",
+   "start": "2026-11-29",
+   "end": "2026-11-30",
+   "n": 1003,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19650",
+   "nttId": "19650",
+   "results": [
+    {
+     "label": "반대",
+     "value": 61.4
+    },
+    {
+     "label": "문제없다",
+     "value": 24.9
+    },
+    {
+     "label": "모름·무응답",
+     "value": 13.7
+    }
+   ]
+  },
+  {
+   "topic": "사회",
+   "question": "12월 3일 '국민주권의 날' 국가지정 필요성",
+   "pollster": "여론조사공정",
+   "start": "2026-11-29",
+   "end": "2026-11-30",
+   "n": 1003,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19650",
+   "nttId": "19650",
+   "results": [
+    {
+     "label": "필요하다",
+     "value": 35.3
+    },
+    {
+     "label": "불필요하다",
+     "value": 55.7
+    },
+    {
+     "label": "모름·무응답",
+     "value": 9.0
+    }
+   ]
+  },
+  {
+   "topic": "사법·정치",
+   "question": "12·3 비상계엄, 내란 여부",
+   "pollster": "여론조사공정",
+   "start": "2026-11-29",
+   "end": "2026-11-30",
+   "n": 1003,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19650",
+   "nttId": "19650",
+   "results": [
+    {
+     "label": "내란이다",
+     "value": 47.5
+    },
+    {
+     "label": "내란이 아니다",
+     "value": 48.2
+    },
+    {
+     "label": "모름·무응답",
+     "value": 4.2
+    }
+   ]
+  },
+  {
+   "topic": "사법·정치",
+   "question": "중지된 이재명 대통령 재판 진행",
+   "pollster": "여론조사공정",
+   "start": "2026-11-29",
+   "end": "2026-11-30",
+   "n": 1003,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19650",
+   "nttId": "19650",
+   "results": [
+    {
+     "label": "지금 바로 진행",
+     "value": 47.7
+    },
+    {
+     "label": "임기 후 진행",
+     "value": 25.8
+    },
+    {
+     "label": "공소 취소",
+     "value": 23.2
+    },
+    {
+     "label": "모름·무응답",
+     "value": 3.3
+    }
+   ]
+  },
+  {
+   "topic": "선거·인물",
+   "question": "차기 대통령 적합도",
+   "pollster": "조원씨앤아이",
+   "start": "2026-11-28",
+   "end": "2026-11-30",
+   "n": 2001,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19652",
+   "nttId": "19652",
+   "results": [
+    {
+     "label": "오세훈",
+     "value": 18.6
+    },
+    {
+     "label": "장동혁",
+     "value": 14.3
+    },
+    {
+     "label": "한동훈",
+     "value": 13.4
+    },
+    {
+     "label": "조국",
+     "value": 11.1
+    },
+    {
+     "label": "김민석",
+     "value": 9.1
+    },
+    {
+     "label": "정청래",
+     "value": 6.3
+    },
+    {
+     "label": "그 외",
+     "value": 15.7
+    },
+    {
+     "label": "없음",
+     "value": 8.4
+    },
+    {
+     "label": "모름·무응답",
+     "value": 3.0
+    }
+   ],
+   "note": "그 외 = 송영길 5.7 + 김부겸 4.7 + 이준석 2.4 + 그 외 인물 2.9"
+  },
+  {
+   "topic": "사법·정치",
+   "question": "조희대 대법원장 탄핵",
+   "pollster": "조원씨앤아이",
+   "start": "2026-11-28",
+   "end": "2026-11-30",
+   "n": 2001,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19652",
+   "nttId": "19652",
+   "results": [
+    {
+     "label": "찬성(계)",
+     "value": 39.5
+    },
+    {
+     "label": "반대(계)",
+     "value": 55.6
+    },
+    {
+     "label": "모름·무응답",
+     "value": 4.8
+    }
+   ]
+  },
+  {
+   "topic": "정당",
+   "question": "한동훈 국민의힘 복당",
+   "pollster": "조원씨앤아이",
+   "start": "2026-11-28",
+   "end": "2026-11-30",
+   "n": 2001,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19652",
+   "nttId": "19652",
+   "results": [
+    {
+     "label": "찬성(계)",
+     "value": 36.9
+    },
+    {
+     "label": "반대(계)",
+     "value": 47.1
+    },
+    {
+     "label": "모름·무응답",
+     "value": 15.9
+    }
+   ]
+  },
+  {
+   "topic": "사법·정치",
+   "question": "조희대 대법원장 탄핵",
+   "pollster": "미디어토마토",
+   "start": "2026-11-30",
+   "end": "2026-12-01",
+   "n": 1034,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19653",
+   "nttId": "19653",
+   "results": [
+    {
+     "label": "찬성",
+     "value": 42.0
+    },
+    {
+     "label": "반대",
+     "value": 49.9
+    },
+    {
+     "label": "모름·무응답",
+     "value": 8.1
+    }
+   ]
+  },
+  {
+   "topic": "정당",
+   "question": "최민희 의원 징계 적절성",
+   "pollster": "미디어토마토",
+   "start": "2026-11-30",
+   "end": "2026-12-01",
+   "n": 1034,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19653",
+   "nttId": "19653",
+   "results": [
+    {
+     "label": "적절",
+     "value": 46.7
+    },
+    {
+     "label": "부적절",
+     "value": 33.6
+    },
+    {
+     "label": "모름·무응답",
+     "value": 19.7
+    }
+   ]
+  },
+  {
+   "topic": "정당",
+   "question": "한동훈 국민의힘 복당",
+   "pollster": "미디어토마토",
+   "start": "2026-11-30",
+   "end": "2026-12-01",
+   "n": 1034,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19653",
+   "nttId": "19653",
+   "results": [
+    {
+     "label": "찬성",
+     "value": 35.4
+    },
+    {
+     "label": "반대",
+     "value": 47.6
+    },
+    {
+     "label": "모름·무응답",
+     "value": 17.1
+    }
+   ]
+  },
+  {
+   "topic": "선거·인물",
+   "question": "차기 대통령 적합도",
+   "pollster": "코리아정보리서치",
+   "start": "2026-11-30",
+   "end": "2026-12-01",
+   "n": 1003,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19654",
+   "nttId": "19654",
+   "results": [
+    {
+     "label": "오세훈",
+     "value": 19.4
+    },
+    {
+     "label": "김민석",
+     "value": 13.9
+    },
+    {
+     "label": "한동훈",
+     "value": 13.3
+    },
+    {
+     "label": "장동혁",
+     "value": 11.6
+    },
+    {
+     "label": "조국",
+     "value": 9.0
+    },
+    {
+     "label": "정청래",
+     "value": 7.2
+    },
+    {
+     "label": "그 외",
+     "value": 7.0
+    },
+    {
+     "label": "없음",
+     "value": 13.0
+    },
+    {
+     "label": "이외 인물·모름",
+     "value": 5.6
+    }
+   ],
+   "note": "그 외 = 이진숙 5.7 + 김두관 1.3"
+  },
+  {
+   "topic": "선거·인물",
+   "question": "차기 대통령 적합도 (범여권)",
+   "pollster": "코리아정보리서치",
+   "start": "2026-11-30",
+   "end": "2026-12-01",
+   "n": 1003,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19654",
+   "nttId": "19654",
+   "results": [
+    {
+     "label": "김민석",
+     "value": 15.8
+    },
+    {
+     "label": "정청래",
+     "value": 9.3
+    },
+    {
+     "label": "김부겸",
+     "value": 9.2
+    },
+    {
+     "label": "조국",
+     "value": 8.7
+    },
+    {
+     "label": "김두관",
+     "value": 3.3
+    },
+    {
+     "label": "없음",
+     "value": 43.3
+    },
+    {
+     "label": "이외 인물·모름",
+     "value": 10.3
+    }
+   ]
+  },
+  {
+   "topic": "선거·인물",
+   "question": "차기 대통령 적합도 (범야권)",
+   "pollster": "코리아정보리서치",
+   "start": "2026-11-30",
+   "end": "2026-12-01",
+   "n": 1003,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19654",
+   "nttId": "19654",
+   "results": [
+    {
+     "label": "오세훈",
+     "value": 23.7
+    },
+    {
+     "label": "한동훈",
+     "value": 15.9
+    },
+    {
+     "label": "장동혁",
+     "value": 13.3
+    },
+    {
+     "label": "이진숙",
+     "value": 6.5
+    },
+    {
+     "label": "주진우",
+     "value": 1.6
+    },
+    {
+     "label": "없음",
+     "value": 34.3
+    },
+    {
+     "label": "이외 인물·모름",
+     "value": 4.7
+    }
+   ]
+  },
+  {
+   "topic": "사법·정치",
+   "question": "12·3 비상계엄, 내란 해당 여부",
+   "pollster": "코리아정보리서치",
+   "start": "2026-11-30",
+   "end": "2026-12-01",
+   "n": 1003,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19654",
+   "nttId": "19654",
+   "results": [
+    {
+     "label": "해당한다",
+     "value": 50.0
+    },
+    {
+     "label": "해당하지 않는다",
+     "value": 43.8
+    },
+    {
+     "label": "모름·무응답",
+     "value": 6.2
+    }
+   ]
+  },
+  {
+   "topic": "경제",
+   "question": "162조원 '미래대응기금' 신설",
+   "pollster": "코리아정보리서치",
+   "start": "2026-11-30",
+   "end": "2026-12-01",
+   "n": 1003,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19654",
+   "nttId": "19654",
+   "results": [
+    {
+     "label": "찬성",
+     "value": 34.3
+    },
+    {
+     "label": "반대",
+     "value": 47.3
+    },
+    {
+     "label": "모름·무응답",
+     "value": 18.4
+    }
+   ]
+  },
+  {
+   "topic": "선거·인물",
+   "question": "제23대 총선 정당 후보 투표",
+   "pollster": "코리아정보리서치",
+   "start": "2026-11-30",
+   "end": "2026-12-01",
+   "n": 1003,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19654",
+   "nttId": "19654",
+   "results": [
+    {
+     "label": "더불어민주당",
+     "value": 31.1
+    },
+    {
+     "label": "국민의힘",
+     "value": 47.3
+    },
+    {
+     "label": "조국혁신당",
+     "value": 9.5
+    },
+    {
+     "label": "진보당",
+     "value": 1.3
+    },
+    {
+     "label": "개혁신당",
+     "value": 1.6
+    },
+    {
+     "label": "기타 정당",
+     "value": 1.8
+    },
+    {
+     "label": "없음",
+     "value": 6.2
+    },
+    {
+     "label": "모름·무응답",
+     "value": 1.3
+    }
+   ]
+  },
+  {
+   "topic": "선거·인물",
+   "question": "장래 정치 지도자 선호도",
+   "pollster": "한국갤럽",
+   "start": "2026-12-01",
+   "end": "2026-12-03",
+   "n": 1000,
+   "method": "전화면접",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19655",
+   "nttId": "19655",
+   "results": [
+    {
+     "label": "한동훈",
+     "value": 10
+    },
+    {
+     "label": "오세훈",
+     "value": 8
+    },
+    {
+     "label": "조국",
+     "value": 6
+    },
+    {
+     "label": "김민석",
+     "value": 4
+    },
+    {
+     "label": "장동혁",
+     "value": 4
+    },
+    {
+     "label": "강훈식",
+     "value": 2
+    },
+    {
+     "label": "그 외",
+     "value": 12
+    },
+    {
+     "label": "의견 유보",
+     "value": 54
+    }
+   ],
+   "note": "자유응답. 그 외 = 정청래 1 + 이준석 1 + 이외 인물 10"
+  },
+  {
+   "topic": "경제",
+   "question": "분야별 정책 평가: 경제",
+   "pollster": "한국갤럽",
+   "start": "2026-12-01",
+   "end": "2026-12-03",
+   "n": 1000,
+   "method": "전화면접",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19655",
+   "nttId": "19655",
+   "results": [
+    {
+     "label": "잘하고 있다",
+     "value": 35
+    },
+    {
+     "label": "잘못하고 있다",
+     "value": 48
+    },
+    {
+     "label": "의견 유보",
+     "value": 17
+    }
+   ]
+  },
+  {
+   "topic": "부동산",
+   "question": "분야별 정책 평가: 부동산",
+   "pollster": "한국갤럽",
+   "start": "2026-12-01",
+   "end": "2026-12-03",
+   "n": 1000,
+   "method": "전화면접",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19655",
+   "nttId": "19655",
+   "results": [
+    {
+     "label": "잘하고 있다",
+     "value": 24
+    },
+    {
+     "label": "잘못하고 있다",
+     "value": 57
+    },
+    {
+     "label": "의견 유보",
+     "value": 19
+    }
+   ]
+  },
+  {
+   "topic": "국정운영",
+   "question": "분야별 정책 평가: 복지",
+   "pollster": "한국갤럽",
+   "start": "2026-12-01",
+   "end": "2026-12-03",
+   "n": 1000,
+   "method": "전화면접",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19655",
+   "nttId": "19655",
+   "results": [
+    {
+     "label": "잘하고 있다",
+     "value": 47
+    },
+    {
+     "label": "잘못하고 있다",
+     "value": 33
+    },
+    {
+     "label": "의견 유보",
+     "value": 20
+    }
+   ]
+  },
+  {
+   "topic": "국정운영",
+   "question": "분야별 정책 평가: 노동",
+   "pollster": "한국갤럽",
+   "start": "2026-12-01",
+   "end": "2026-12-03",
+   "n": 1000,
+   "method": "전화면접",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19655",
+   "nttId": "19655",
+   "results": [
+    {
+     "label": "잘하고 있다",
+     "value": 32
+    },
+    {
+     "label": "잘못하고 있다",
+     "value": 40
+    },
+    {
+     "label": "의견 유보",
+     "value": 28
+    }
+   ]
+  },
+  {
+   "topic": "외교·안보",
+   "question": "분야별 정책 평가: 대북",
+   "pollster": "한국갤럽",
+   "start": "2026-12-01",
+   "end": "2026-12-03",
+   "n": 1000,
+   "method": "전화면접",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19655",
+   "nttId": "19655",
+   "results": [
+    {
+     "label": "잘하고 있다",
+     "value": 25
+    },
+    {
+     "label": "잘못하고 있다",
+     "value": 50
+    },
+    {
+     "label": "의견 유보",
+     "value": 26
+    }
+   ]
+  },
+  {
+   "topic": "외교·안보",
+   "question": "분야별 정책 평가: 외교",
+   "pollster": "한국갤럽",
+   "start": "2026-12-01",
+   "end": "2026-12-03",
+   "n": 1000,
+   "method": "전화면접",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19655",
+   "nttId": "19655",
+   "results": [
+    {
+     "label": "잘하고 있다",
+     "value": 45
+    },
+    {
+     "label": "잘못하고 있다",
+     "value": 35
+    },
+    {
+     "label": "의견 유보",
+     "value": 19
+    }
+   ]
+  },
+  {
+   "topic": "국정운영",
+   "question": "분야별 정책 평가: 공직자 인사",
+   "pollster": "한국갤럽",
+   "start": "2026-12-01",
+   "end": "2026-12-03",
+   "n": 1000,
+   "method": "전화면접",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19655",
+   "nttId": "19655",
+   "results": [
+    {
+     "label": "잘하고 있다",
+     "value": 21
+    },
+    {
+     "label": "잘못하고 있다",
+     "value": 53
+    },
+    {
+     "label": "의견 유보",
+     "value": 26
+    }
+   ]
+  },
+  {
+   "topic": "선거·인물",
+   "question": "2028 총선 프레임: 정부·여당 지원론 vs 심판론",
+   "pollster": "리서치뷰",
+   "start": "2026-11-28",
+   "end": "2026-11-30",
+   "n": 1000,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19651",
+   "nttId": "19651",
+   "results": [
+    {
+     "label": "지원론",
+     "value": 32.5
+    },
+    {
+     "label": "심판론",
+     "value": 56.4
+    },
+    {
+     "label": "모름·기타",
+     "value": 11.1
+    }
+   ]
   }
  ],
  "issues_checked": [
@@ -82380,6 +83927,17 @@
   "19641",
   "19642",
   "19644",
-  "19645"
+  "19645",
+  "19643",
+  "19646",
+  "19647",
+  "19648",
+  "19649",
+  "19650",
+  "19651",
+  "19652",
+  "19653",
+  "19654",
+  "19655"
  ]
 }
