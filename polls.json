@@ -83632,6 +83632,414 @@
      "value": 11.1
     }
    ]
+  },
+  {
+   "topic": "선거·인물",
+   "question": "차기 대통령 선호도 (범여권)",
+   "pollster": "여론조사꽃 (전화면접)",
+   "start": "2026-12-04",
+   "end": "2026-12-05",
+   "n": 1005,
+   "method": "전화면접",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19657",
+   "nttId": "19657",
+   "results": [
+    {
+     "label": "조국",
+     "value": 9.0
+    },
+    {
+     "label": "강훈식",
+     "value": 5.3
+    },
+    {
+     "label": "김부겸",
+     "value": 4.8
+    },
+    {
+     "label": "정청래",
+     "value": 4.6
+    },
+    {
+     "label": "김민석",
+     "value": 4.2
+    },
+    {
+     "label": "송영길",
+     "value": 2.9
+    },
+    {
+     "label": "그 외",
+     "value": 3.4
+    },
+    {
+     "label": "없음",
+     "value": 61.4
+    },
+    {
+     "label": "모름·무응답",
+     "value": 4.4
+    }
+   ],
+   "note": "그 외 = 추미애 2.3 + 다른 인물 1.1"
+  },
+  {
+   "topic": "선거·인물",
+   "question": "차기 대통령 선호도 (범야권)",
+   "pollster": "여론조사꽃 (전화면접)",
+   "start": "2026-12-04",
+   "end": "2026-12-05",
+   "n": 1005,
+   "method": "전화면접",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19657",
+   "nttId": "19657",
+   "results": [
+    {
+     "label": "오세훈",
+     "value": 19.0
+    },
+    {
+     "label": "한동훈",
+     "value": 10.4
+    },
+    {
+     "label": "장동혁",
+     "value": 6.3
+    },
+    {
+     "label": "유승민",
+     "value": 4.7
+    },
+    {
+     "label": "이진숙",
+     "value": 2.8
+    },
+    {
+     "label": "이준석",
+     "value": 2.6
+    },
+    {
+     "label": "그 외",
+     "value": 3.3
+    },
+    {
+     "label": "없음",
+     "value": 48.2
+    },
+    {
+     "label": "모름·무응답",
+     "value": 2.7
+    }
+   ],
+   "note": "그 외 = 안철수 2.4 + 다른 인물 0.9"
+  },
+  {
+   "topic": "외교·안보",
+   "question": "대북 정책 방향 (中 북핵 사실상 인정 평가 속)",
+   "pollster": "여론조사꽃 (전화면접)",
+   "start": "2026-12-04",
+   "end": "2026-12-05",
+   "n": 1005,
+   "method": "전화면접",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19657",
+   "nttId": "19657",
+   "results": [
+    {
+     "label": "비핵화 비현실, 새 대북관계 모색",
+     "value": 48.2
+    },
+    {
+     "label": "미·일 공조 제재·압박",
+     "value": 46.3
+    },
+    {
+     "label": "모름·무응답",
+     "value": 5.6
+    }
+   ]
+  },
+  {
+   "topic": "사법·정치",
+   "question": "12·3 계엄 진상규명·책임자 처벌 정도",
+   "pollster": "여론조사꽃 (전화면접)",
+   "start": "2026-12-04",
+   "end": "2026-12-05",
+   "n": 1005,
+   "method": "전화면접",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19657",
+   "nttId": "19657",
+   "results": [
+    {
+     "label": "미흡하다",
+     "value": 48.3
+    },
+    {
+     "label": "적절하다",
+     "value": 19.3
+    },
+    {
+     "label": "과도하다",
+     "value": 28.4
+    },
+    {
+     "label": "모름·무응답",
+     "value": 4.0
+    }
+   ]
+  },
+  {
+   "topic": "사법·정치",
+   "question": "법관대표회의 조희대 탄핵 반대 입장 표명",
+   "pollster": "여론조사꽃 (전화면접)",
+   "start": "2026-12-04",
+   "end": "2026-12-05",
+   "n": 1005,
+   "method": "전화면접",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19657",
+   "nttId": "19657",
+   "results": [
+    {
+     "label": "계엄엔 침묵, 탄핵에만 나서 부적절",
+     "value": 59.5
+    },
+    {
+     "label": "과도한 탄핵 추진에 맞선 정당한 입장",
+     "value": 31.2
+    },
+    {
+     "label": "모름·무응답",
+     "value": 9.2
+    }
+   ]
+  },
+  {
+   "topic": "사법·정치",
+   "question": "조희대 대법원장 탄핵",
+   "pollster": "여론조사꽃 (전화면접)",
+   "start": "2026-12-04",
+   "end": "2026-12-05",
+   "n": 1005,
+   "method": "전화면접",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19657",
+   "nttId": "19657",
+   "results": [
+    {
+     "label": "찬성",
+     "value": 42.5
+    },
+    {
+     "label": "반대",
+     "value": 48.1
+    },
+    {
+     "label": "모름·무응답",
+     "value": 9.4
+    }
+   ]
+  },
+  {
+   "topic": "선거·인물",
+   "question": "차기 대통령 선호도 (범여권)",
+   "pollster": "여론조사꽃 (ARS)",
+   "start": "2026-12-04",
+   "end": "2026-12-05",
+   "n": 1003,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19658",
+   "nttId": "19658",
+   "results": [
+    {
+     "label": "조국",
+     "value": 11.4
+    },
+    {
+     "label": "정청래",
+     "value": 10.5
+    },
+    {
+     "label": "김부겸",
+     "value": 7.8
+    },
+    {
+     "label": "김민석",
+     "value": 7.6
+    },
+    {
+     "label": "강훈식",
+     "value": 7.3
+    },
+    {
+     "label": "송영길",
+     "value": 4.1
+    },
+    {
+     "label": "그 외",
+     "value": 23.9
+    },
+    {
+     "label": "없음",
+     "value": 23.4
+    },
+    {
+     "label": "모름·무응답",
+     "value": 3.9
+    }
+   ],
+   "note": "그 외 = 추미애 4.0 + 다른 인물 19.9"
+  },
+  {
+   "topic": "선거·인물",
+   "question": "차기 대통령 선호도 (범야권)",
+   "pollster": "여론조사꽃 (ARS)",
+   "start": "2026-12-04",
+   "end": "2026-12-05",
+   "n": 1003,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19658",
+   "nttId": "19658",
+   "results": [
+    {
+     "label": "오세훈",
+     "value": 18.5
+    },
+    {
+     "label": "한동훈",
+     "value": 13.9
+    },
+    {
+     "label": "장동혁",
+     "value": 11.2
+    },
+    {
+     "label": "이진숙",
+     "value": 5.8
+    },
+    {
+     "label": "유승민",
+     "value": 5.4
+    },
+    {
+     "label": "이준석",
+     "value": 3.1
+    },
+    {
+     "label": "그 외",
+     "value": 10.0
+    },
+    {
+     "label": "없음",
+     "value": 28.7
+    },
+    {
+     "label": "모름·무응답",
+     "value": 3.3
+    }
+   ],
+   "note": "그 외 = 안철수 2.4 + 다른 인물 7.6"
+  },
+  {
+   "topic": "외교·안보",
+   "question": "대북 정책 방향 (中 북핵 사실상 인정 평가 속)",
+   "pollster": "여론조사꽃 (ARS)",
+   "start": "2026-12-04",
+   "end": "2026-12-05",
+   "n": 1003,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19658",
+   "nttId": "19658",
+   "results": [
+    {
+     "label": "비핵화 비현실, 새 대북관계 모색",
+     "value": 43.3
+    },
+    {
+     "label": "미·일 공조 제재·압박",
+     "value": 44.6
+    },
+    {
+     "label": "모름·무응답",
+     "value": 12.0
+    }
+   ]
+  },
+  {
+   "topic": "사법·정치",
+   "question": "12·3 계엄 진상규명·책임자 처벌 정도",
+   "pollster": "여론조사꽃 (ARS)",
+   "start": "2026-12-04",
+   "end": "2026-12-05",
+   "n": 1003,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19658",
+   "nttId": "19658",
+   "results": [
+    {
+     "label": "미흡하다",
+     "value": 46.6
+    },
+    {
+     "label": "적절하다",
+     "value": 10.6
+    },
+    {
+     "label": "과도하다",
+     "value": 34.1
+    },
+    {
+     "label": "모름·무응답",
+     "value": 8.6
+    }
+   ]
+  },
+  {
+   "topic": "사법·정치",
+   "question": "법관대표회의 조희대 탄핵 반대 입장 표명",
+   "pollster": "여론조사꽃 (ARS)",
+   "start": "2026-12-04",
+   "end": "2026-12-05",
+   "n": 1003,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19658",
+   "nttId": "19658",
+   "results": [
+    {
+     "label": "계엄엔 침묵, 탄핵에만 나서 부적절",
+     "value": 52.6
+    },
+    {
+     "label": "과도한 탄핵 추진에 맞선 정당한 입장",
+     "value": 36.8
+    },
+    {
+     "label": "모름·무응답",
+     "value": 10.7
+    }
+   ]
+  },
+  {
+   "topic": "사법·정치",
+   "question": "조희대 대법원장 탄핵",
+   "pollster": "여론조사꽃 (ARS)",
+   "start": "2026-12-04",
+   "end": "2026-12-05",
+   "n": 1003,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19658",
+   "nttId": "19658",
+   "results": [
+    {
+     "label": "찬성",
+     "value": 45.7
+    },
+    {
+     "label": "반대",
+     "value": 47.3
+    },
+    {
+     "label": "모름·무응답",
+     "value": 7.0
+    }
+   ]
   }
  ],
  "issues_checked": [
@@ -84309,6 +84717,8 @@
   "19653",
   "19654",
   "19655",
-  "19656"
+  "19656",
+  "19657",
+  "19658"
  ]
 }
