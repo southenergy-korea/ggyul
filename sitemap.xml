@@ -1,11 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://ggyul.com/</loc><lastmod>2026-12-09</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
-  <url><loc>https://ggyul.com/party/</loc><lastmod>2026-12-09</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>https://ggyul.com/issues/</loc><lastmod>2026-12-09</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>https://ggyul.com/method/</loc><lastmod>2026-12-09</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://ggyul.com/</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
+  <url><loc>https://ggyul.com/party/</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://ggyul.com/issues/</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://ggyul.com/method/</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://ggyul.com/issues/all/</loc><lastmod>2026-12-05</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
-  <url><loc>https://ggyul.com/pollster/</loc><lastmod>2026-12-05</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://ggyul.com/pollster/</loc><lastmod>2026-12-08</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://ggyul.com/pollster/KSOI/</loc><lastmod>2026-12-08</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://ggyul.com/issues/%EC%A1%B0%ED%9D%AC%EB%8C%80-%EB%8C%80%EB%B2%95%EC%9B%90%EC%9E%A5-%ED%83%84%ED%95%B5/</loc><lastmod>2026-12-05</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://ggyul.com/issues/%EC%B0%A8%EA%B8%B0-%EB%8C%80%ED%86%B5%EB%A0%B9-%EC%A0%81%ED%95%A9%EB%8F%84-%EB%B2%94%EC%97%AC%EA%B6%8C/</loc><lastmod>2026-12-05</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://ggyul.com/issues/%EC%B0%A8%EA%B8%B0-%EB%8C%80%ED%86%B5%EB%A0%B9-%EC%A0%81%ED%95%A9%EB%8F%84-%EB%B2%94%EC%95%BC%EA%B6%8C/</loc><lastmod>2026-12-05</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
@@ -67,7 +68,6 @@
   <url><loc>https://ggyul.com/issues/%ED%96%A5%ED%9B%84-%ED%95%9C%EB%B0%98%EB%8F%84-%ED%8F%89%ED%99%94-%EC%A0%84%EB%A7%9D/</loc><lastmod>2026-11-24</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://ggyul.com/issues/%EB%8C%80%ED%86%B5%EB%A0%B9-%EC%A7%81%EB%AC%B4-%EA%B0%80%EC%9E%A5-%EC%9E%98%ED%95%98%EB%8A%94-%EB%B6%84%EC%95%BC/</loc><lastmod>2026-11-24</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://ggyul.com/issues/%EB%8C%80%ED%86%B5%EB%A0%B9-%EC%A7%81%EB%AC%B4-%EA%B0%80%EC%9E%A5-%EB%AA%BB%ED%95%98%EB%8A%94-%EB%B6%84%EC%95%BC/</loc><lastmod>2026-11-24</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://ggyul.com/pollster/KSOI/</loc><lastmod>2026-11-24</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://ggyul.com/pollster/%ED%95%9C%EA%B8%B8%EB%A6%AC%EC%84%9C%EC%B9%98/</loc><lastmod>2026-11-23</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://ggyul.com/issues/%ED%95%9C%EB%8D%95%EC%88%98-%EB%82%B4%EB%9E%80-%EC%9E%AC%ED%8C%90/</loc><lastmod>2026-11-21</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://ggyul.com/issues/%EC%9E%A5%EB%8F%99%ED%98%81-%EA%B5%AD%EB%AF%BC%EC%9D%98%ED%9E%98-%EB%8C%80%ED%91%9C-%ED%8F%89%EA%B0%80/</loc><lastmod>2026-11-21</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
