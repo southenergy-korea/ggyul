@@ -717,6 +717,19 @@ function renderIssues(){
   // 실제 배포 주소(ggyul.com 또는 *.pages.dev)에서는 그 주소로 코드를 만들고, 그 밖(미리보기)에서는 퍼가기를 잠시 막습니다
   const H=location.hostname, LIVE=/(^|\.)ggyul\.com$|\.pages\.dev$/.test(H), SITE=LIVE?location.origin+"/":"https://ggyul.com/";
   const NAME={approval:"대통령 지지율",party:"정당 지지율"}, PATH={approval:"",party:"party/"};
+  // 미리보기(Claude 아티팩트 등)에는 쟁점별·조사기관별 하위 페이지가 없으니 그 링크는 실제 사이트로 보냅니다
+  if(!LIVE){
+    const T=document.querySelector('a[data-v="approval"]'), B=T?new URL(T.getAttribute("href")||"./",location.href).pathname:"/", OK=["","party/","issues/","method/"];
+    document.querySelectorAll("a[href]").forEach(a=>{
+      const h=a.getAttribute("href")||"";
+      if(/^(https?:|#|data:|mailto:|\$)/.test(h))return;
+      const u=new URL(h,location.href);
+      if(!u.pathname.startsWith(B))return;
+      const rel=decodeURIComponent(u.pathname.slice(B.length));
+      if(OK.includes(rel))return;
+      a.href="https://ggyul.com/"+rel+u.search+u.hash; a.target="_blank"; a.rel="noopener";
+    });
+  }
   if(EMBED){
     const v=document.body.dataset.page, sec=document.getElementById("v-"+v);
     const c=document.createElement("div"); c.className="credit";
