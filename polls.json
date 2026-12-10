@@ -84161,6 +84161,221 @@
      "value": 7.0
     }
    ]
+  },
+  {
+   "topic": "경제",
+   "question": "향후 경제 상황 전망",
+   "pollster": "KSOI",
+   "start": "2026-12-07",
+   "end": "2026-12-08",
+   "n": 1000,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19660",
+   "nttId": "19660",
+   "results": [
+    {
+     "label": "좋아질 것(계)",
+     "value": 35.0
+    },
+    {
+     "label": "나빠질 것(계)",
+     "value": 58.5
+    },
+    {
+     "label": "모름·무응답",
+     "value": 6.5
+    }
+   ]
+  },
+  {
+   "topic": "외교·안보",
+   "question": "향후 한반도 평화 전망",
+   "pollster": "KSOI",
+   "start": "2026-12-07",
+   "end": "2026-12-08",
+   "n": 1000,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19660",
+   "nttId": "19660",
+   "results": [
+    {
+     "label": "좋아질 것(계)",
+     "value": 32.6
+    },
+    {
+     "label": "나빠질 것(계)",
+     "value": 56.0
+    },
+    {
+     "label": "모름·무응답",
+     "value": 11.4
+    }
+   ]
+  },
+  {
+   "topic": "국정운영",
+   "question": "대통령 직무 가장 잘하는 분야",
+   "pollster": "KSOI",
+   "start": "2026-12-07",
+   "end": "2026-12-08",
+   "n": 1000,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19660",
+   "nttId": "19660",
+   "results": [
+    {
+     "label": "국민통합",
+     "value": 2.1
+    },
+    {
+     "label": "내란세력 척결",
+     "value": 5.9
+    },
+    {
+     "label": "경제회복",
+     "value": 12.8
+    },
+    {
+     "label": "외교안보",
+     "value": 13.7
+    },
+    {
+     "label": "복지노동",
+     "value": 8.1
+    },
+    {
+     "label": "기타",
+     "value": 7.4
+    },
+    {
+     "label": "없음",
+     "value": 44.0
+    },
+    {
+     "label": "모름·무응답",
+     "value": 5.9
+    }
+   ]
+  },
+  {
+   "topic": "국정운영",
+   "question": "대통령 직무 가장 못하는 분야",
+   "pollster": "KSOI",
+   "start": "2026-12-07",
+   "end": "2026-12-08",
+   "n": 1000,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19660",
+   "nttId": "19660",
+   "results": [
+    {
+     "label": "국민통합",
+     "value": 15.8
+    },
+    {
+     "label": "내란세력 척결",
+     "value": 19.9
+    },
+    {
+     "label": "경제회복",
+     "value": 19.8
+    },
+    {
+     "label": "외교안보",
+     "value": 11.0
+    },
+    {
+     "label": "복지노동",
+     "value": 2.9
+    },
+    {
+     "label": "기타",
+     "value": 10.7
+    },
+    {
+     "label": "없음",
+     "value": 14.7
+    },
+    {
+     "label": "모름·무응답",
+     "value": 5.2
+    }
+   ]
+  },
+  {
+   "topic": "국정운영",
+   "question": "한준호 행정안전부 장관 임명",
+   "pollster": "KSOI",
+   "start": "2026-12-07",
+   "end": "2026-12-08",
+   "n": 1000,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19660",
+   "nttId": "19660",
+   "results": [
+    {
+     "label": "찬성",
+     "value": 24.5
+    },
+    {
+     "label": "반대",
+     "value": 53.9
+    },
+    {
+     "label": "모름·무응답",
+     "value": 21.7
+    }
+   ]
+  },
+  {
+   "topic": "사법·정치",
+   "question": "법관들의 집단적 의견 표명(대법원장 탄핵 관련)",
+   "pollster": "KSOI",
+   "start": "2026-12-07",
+   "end": "2026-12-08",
+   "n": 1000,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19660",
+   "nttId": "19660",
+   "results": [
+    {
+     "label": "적절하다",
+     "value": 44.0
+    },
+    {
+     "label": "적절하지 않다",
+     "value": 40.1
+    },
+    {
+     "label": "모름·무응답",
+     "value": 15.9
+    }
+   ]
+  },
+  {
+   "topic": "사회",
+   "question": "법정 정년 65세 단계적 연장",
+   "pollster": "KSOI",
+   "start": "2026-12-07",
+   "end": "2026-12-08",
+   "n": 1000,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19660",
+   "nttId": "19660",
+   "results": [
+    {
+     "label": "찬성",
+     "value": 55.3
+    },
+    {
+     "label": "반대",
+     "value": 30.5
+    },
+    {
+     "label": "모름·무응답",
+     "value": 14.3
+    }
+   ]
   }
  ],
  "issues_checked": [
@@ -84840,6 +85055,7 @@
   "19655",
   "19656",
   "19657",
-  "19658"
+  "19658",
+  "19660"
  ]
 }
