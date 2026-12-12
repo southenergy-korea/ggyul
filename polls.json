@@ -84767,6 +84767,694 @@
      "value": 14.3
     }
    ]
+  },
+  {
+   "topic": "선거·인물",
+   "question": "차기 대통령 적합도",
+   "pollster": "코리아정보리서치",
+   "start": "2026-12-07",
+   "end": "2026-12-08",
+   "n": 1004,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19661",
+   "nttId": "19661",
+   "results": [
+    {
+     "label": "오세훈",
+     "value": 16.0
+    },
+    {
+     "label": "김민석",
+     "value": 14.8
+    },
+    {
+     "label": "장동혁",
+     "value": 13.8
+    },
+    {
+     "label": "한동훈",
+     "value": 12.8
+    },
+    {
+     "label": "조국",
+     "value": 9.5
+    },
+    {
+     "label": "정청래",
+     "value": 7.1
+    },
+    {
+     "label": "그 외",
+     "value": 7.7
+    },
+    {
+     "label": "없음",
+     "value": 13.0
+    },
+    {
+     "label": "모름·무응답",
+     "value": 5.3
+    }
+   ],
+   "note": "그 외 = 이진숙 6.4 + 김두관 1.3"
+  },
+  {
+   "topic": "선거·인물",
+   "question": "차기 대통령 적합도 (범여권)",
+   "pollster": "코리아정보리서치",
+   "start": "2026-12-07",
+   "end": "2026-12-08",
+   "n": 1004,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19661",
+   "nttId": "19661",
+   "results": [
+    {
+     "label": "김민석",
+     "value": 13.5
+    },
+    {
+     "label": "조국",
+     "value": 10.6
+    },
+    {
+     "label": "김부겸",
+     "value": 10.1
+    },
+    {
+     "label": "정청래",
+     "value": 9.6
+    },
+    {
+     "label": "김두관",
+     "value": 1.9
+    },
+    {
+     "label": "없음",
+     "value": 43.6
+    },
+    {
+     "label": "모름·무응답",
+     "value": 10.7
+    }
+   ]
+  },
+  {
+   "topic": "선거·인물",
+   "question": "차기 대통령 적합도 (범야권)",
+   "pollster": "코리아정보리서치",
+   "start": "2026-12-07",
+   "end": "2026-12-08",
+   "n": 1004,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19661",
+   "nttId": "19661",
+   "results": [
+    {
+     "label": "오세훈",
+     "value": 20.6
+    },
+    {
+     "label": "장동혁",
+     "value": 16.1
+    },
+    {
+     "label": "한동훈",
+     "value": 14.7
+    },
+    {
+     "label": "이진숙",
+     "value": 7.8
+    },
+    {
+     "label": "나경원",
+     "value": 2.8
+    },
+    {
+     "label": "없음",
+     "value": 32.9
+    },
+    {
+     "label": "모름·무응답",
+     "value": 5.2
+    }
+   ]
+  },
+  {
+   "topic": "국정운영",
+   "question": "장관 후보자 지명(강금실·임웅순 등) 평가",
+   "pollster": "코리아정보리서치",
+   "start": "2026-12-07",
+   "end": "2026-12-08",
+   "n": 1004,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19661",
+   "nttId": "19661",
+   "results": [
+    {
+     "label": "잘한 인사",
+     "value": 31.0
+    },
+    {
+     "label": "잘못한 인사",
+     "value": 60.2
+    },
+    {
+     "label": "모름·무응답",
+     "value": 8.8
+    }
+   ],
+   "note": "강금실 국정원장·임웅순 외교·홍익표 통일·한준호 행안·강유정 문체부 후보 지명"
+  },
+  {
+   "topic": "사법·정치",
+   "question": "조희대 대법원장 탄핵 추진",
+   "pollster": "코리아정보리서치",
+   "start": "2026-12-07",
+   "end": "2026-12-08",
+   "n": 1004,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19661",
+   "nttId": "19661",
+   "results": [
+    {
+     "label": "찬성",
+     "value": 38.8
+    },
+    {
+     "label": "반대",
+     "value": 55.8
+    },
+    {
+     "label": "모름·무응답",
+     "value": 5.4
+    }
+   ]
+  },
+  {
+   "topic": "외교·안보",
+   "question": "북한 비핵화 진전 없어도 남북대화 재개",
+   "pollster": "코리아정보리서치",
+   "start": "2026-12-07",
+   "end": "2026-12-08",
+   "n": 1004,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19661",
+   "nttId": "19661",
+   "results": [
+    {
+     "label": "필요",
+     "value": 52.3
+    },
+    {
+     "label": "불필요",
+     "value": 41.0
+    },
+    {
+     "label": "모름·무응답",
+     "value": 6.7
+    }
+   ]
+  },
+  {
+   "topic": "외교·안보",
+   "question": "이재명 정부 대북 정책(북핵 위기 대응 등) 평가",
+   "pollster": "NBS",
+   "start": "2026-12-07",
+   "end": "2026-12-09",
+   "n": 1001,
+   "method": "전화면접",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19662",
+   "nttId": "19662",
+   "results": [
+    {
+     "label": "잘함(계)",
+     "value": 34.0
+    },
+    {
+     "label": "잘못함(계)",
+     "value": 52.0
+    },
+    {
+     "label": "모름·무응답",
+     "value": 14.0
+    }
+   ]
+  },
+  {
+   "topic": "외교·안보",
+   "question": "이재명 정부 외교 정책(주변국) 평가",
+   "pollster": "NBS",
+   "start": "2026-12-07",
+   "end": "2026-12-09",
+   "n": 1001,
+   "method": "전화면접",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19662",
+   "nttId": "19662",
+   "results": [
+    {
+     "label": "잘함(계)",
+     "value": 46.0
+    },
+    {
+     "label": "잘못함(계)",
+     "value": 43.0
+    },
+    {
+     "label": "모름·무응답",
+     "value": 10.0
+    }
+   ]
+  },
+  {
+   "topic": "부동산",
+   "question": "이재명 정부 부동산 정책(집값 안정 등) 평가",
+   "pollster": "NBS",
+   "start": "2026-12-07",
+   "end": "2026-12-09",
+   "n": 1001,
+   "method": "전화면접",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19662",
+   "nttId": "19662",
+   "results": [
+    {
+     "label": "잘함(계)",
+     "value": 30.0
+    },
+    {
+     "label": "잘못함(계)",
+     "value": 60.0
+    },
+    {
+     "label": "모름·무응답",
+     "value": 10.0
+    }
+   ]
+  },
+  {
+   "topic": "경제",
+   "question": "이재명 정부 경제 정책(물가·일자리) 평가",
+   "pollster": "NBS",
+   "start": "2026-12-07",
+   "end": "2026-12-09",
+   "n": 1001,
+   "method": "전화면접",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19662",
+   "nttId": "19662",
+   "results": [
+    {
+     "label": "잘함(계)",
+     "value": 35.0
+    },
+    {
+     "label": "잘못함(계)",
+     "value": 58.0
+    },
+    {
+     "label": "모름·무응답",
+     "value": 7.0
+    }
+   ]
+  },
+  {
+   "topic": "사회",
+   "question": "이재명 정부 복지 정책(사회적 약자 보호) 평가",
+   "pollster": "NBS",
+   "start": "2026-12-07",
+   "end": "2026-12-09",
+   "n": 1001,
+   "method": "전화면접",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19662",
+   "nttId": "19662",
+   "results": [
+    {
+     "label": "잘함(계)",
+     "value": 54.0
+    },
+    {
+     "label": "잘못함(계)",
+     "value": 36.0
+    },
+    {
+     "label": "모름·무응답",
+     "value": 9.0
+    }
+   ]
+  },
+  {
+   "topic": "국정운영",
+   "question": "정부 신뢰도",
+   "pollster": "NBS",
+   "start": "2026-12-07",
+   "end": "2026-12-09",
+   "n": 1001,
+   "method": "전화면접",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19662",
+   "nttId": "19662",
+   "results": [
+    {
+     "label": "신뢰(계)",
+     "value": 43.0
+    },
+    {
+     "label": "불신(계)",
+     "value": 51.0
+    },
+    {
+     "label": "모름·무응답",
+     "value": 6.0
+    }
+   ]
+  },
+  {
+   "topic": "국정운영",
+   "question": "국회 신뢰도",
+   "pollster": "NBS",
+   "start": "2026-12-07",
+   "end": "2026-12-09",
+   "n": 1001,
+   "method": "전화면접",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19662",
+   "nttId": "19662",
+   "results": [
+    {
+     "label": "신뢰(계)",
+     "value": 22.0
+    },
+    {
+     "label": "불신(계)",
+     "value": 74.0
+    },
+    {
+     "label": "모름·무응답",
+     "value": 5.0
+    }
+   ]
+  },
+  {
+   "topic": "사법·정치",
+   "question": "법원 신뢰도",
+   "pollster": "NBS",
+   "start": "2026-12-07",
+   "end": "2026-12-09",
+   "n": 1001,
+   "method": "전화면접",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19662",
+   "nttId": "19662",
+   "results": [
+    {
+     "label": "신뢰(계)",
+     "value": 39.0
+    },
+    {
+     "label": "불신(계)",
+     "value": 53.0
+    },
+    {
+     "label": "모름·무응답",
+     "value": 8.0
+    }
+   ]
+  },
+  {
+   "topic": "사법·정치",
+   "question": "헌법재판소 신뢰도",
+   "pollster": "NBS",
+   "start": "2026-12-07",
+   "end": "2026-12-09",
+   "n": 1001,
+   "method": "전화면접",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19662",
+   "nttId": "19662",
+   "results": [
+    {
+     "label": "신뢰(계)",
+     "value": 47.0
+    },
+    {
+     "label": "불신(계)",
+     "value": 44.0
+    },
+    {
+     "label": "모름·무응답",
+     "value": 9.0
+    }
+   ]
+  },
+  {
+   "topic": "국정운영",
+   "question": "지방자치단체 신뢰도",
+   "pollster": "NBS",
+   "start": "2026-12-07",
+   "end": "2026-12-09",
+   "n": 1001,
+   "method": "전화면접",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19662",
+   "nttId": "19662",
+   "results": [
+    {
+     "label": "신뢰(계)",
+     "value": 40.0
+    },
+    {
+     "label": "불신(계)",
+     "value": 51.0
+    },
+    {
+     "label": "모름·무응답",
+     "value": 8.0
+    }
+   ]
+  },
+  {
+   "topic": "국정운영",
+   "question": "경찰 신뢰도",
+   "pollster": "NBS",
+   "start": "2026-12-07",
+   "end": "2026-12-09",
+   "n": 1001,
+   "method": "전화면접",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19662",
+   "nttId": "19662",
+   "results": [
+    {
+     "label": "신뢰(계)",
+     "value": 41.0
+    },
+    {
+     "label": "불신(계)",
+     "value": 53.0
+    },
+    {
+     "label": "모름·무응답",
+     "value": 6.0
+    }
+   ]
+  },
+  {
+   "topic": "국정운영",
+   "question": "공소청 신뢰도",
+   "pollster": "NBS",
+   "start": "2026-12-07",
+   "end": "2026-12-09",
+   "n": 1001,
+   "method": "전화면접",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19662",
+   "nttId": "19662",
+   "results": [
+    {
+     "label": "신뢰(계)",
+     "value": 26.0
+    },
+    {
+     "label": "불신(계)",
+     "value": 57.0
+    },
+    {
+     "label": "모름·무응답",
+     "value": 16.0
+    }
+   ],
+   "note": "반올림으로 합 99"
+  },
+  {
+   "topic": "경제",
+   "question": "현재 국가경제 인식",
+   "pollster": "NBS",
+   "start": "2026-12-07",
+   "end": "2026-12-09",
+   "n": 1001,
+   "method": "전화면접",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19662",
+   "nttId": "19662",
+   "results": [
+    {
+     "label": "좋다(계)",
+     "value": 34.0
+    },
+    {
+     "label": "나쁘다(계)",
+     "value": 62.0
+    },
+    {
+     "label": "모름·무응답",
+     "value": 4.0
+    }
+   ]
+  },
+  {
+   "topic": "경제",
+   "question": "6개월 후 국가경제 전망",
+   "pollster": "NBS",
+   "start": "2026-12-07",
+   "end": "2026-12-09",
+   "n": 1001,
+   "method": "전화면접",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19662",
+   "nttId": "19662",
+   "results": [
+    {
+     "label": "좋아질 것",
+     "value": 24.0
+    },
+    {
+     "label": "별로 차이 없을 것",
+     "value": 42.0
+    },
+    {
+     "label": "나빠질 것",
+     "value": 30.0
+    },
+    {
+     "label": "모름·무응답",
+     "value": 4.0
+    }
+   ]
+  },
+  {
+   "topic": "경제",
+   "question": "한국은행 기준금리 인상(11월 26일) 평가",
+   "pollster": "NBS",
+   "start": "2026-12-07",
+   "end": "2026-12-09",
+   "n": 1001,
+   "method": "전화면접",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19662",
+   "nttId": "19662",
+   "results": [
+    {
+     "label": "잘한 결정",
+     "value": 41.0
+    },
+    {
+     "label": "잘못한 결정",
+     "value": 37.0
+    },
+    {
+     "label": "모름·무응답",
+     "value": 22.0
+    }
+   ]
+  },
+  {
+   "topic": "국정운영",
+   "question": "한준호 행정안전부 장관 후보 적합 여부",
+   "pollster": "한국갤럽",
+   "start": "2026-12-08",
+   "end": "2026-12-10",
+   "n": 1003,
+   "method": "전화면접",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19663",
+   "nttId": "19663",
+   "results": [
+    {
+     "label": "적합",
+     "value": 17.0
+    },
+    {
+     "label": "부적합",
+     "value": 54.0
+    },
+    {
+     "label": "의견 유보",
+     "value": 29.0
+    }
+   ]
+  },
+  {
+   "topic": "국정운영",
+   "question": "강금실 국정원장 후보 적합 여부",
+   "pollster": "한국갤럽",
+   "start": "2026-12-08",
+   "end": "2026-12-10",
+   "n": 1003,
+   "method": "전화면접",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19663",
+   "nttId": "19663",
+   "results": [
+    {
+     "label": "적합",
+     "value": 25.0
+    },
+    {
+     "label": "부적합",
+     "value": 40.0
+    },
+    {
+     "label": "의견 유보",
+     "value": 35.0
+    }
+   ]
+  },
+  {
+   "topic": "사회",
+   "question": "법정 정년 60세→65세 상향",
+   "pollster": "한국갤럽",
+   "start": "2026-12-08",
+   "end": "2026-12-10",
+   "n": 1003,
+   "method": "전화면접",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19663",
+   "nttId": "19663",
+   "results": [
+    {
+     "label": "올려야 한다",
+     "value": 70.0
+    },
+    {
+     "label": "유지해야 한다",
+     "value": 23.0
+    },
+    {
+     "label": "모름·무응답",
+     "value": 7.0
+    }
+   ]
+  },
+  {
+   "topic": "사회",
+   "question": "일자리 정책 우선순위(청년 고용 vs 정년 연장)",
+   "pollster": "한국갤럽",
+   "start": "2026-12-08",
+   "end": "2026-12-10",
+   "n": 1003,
+   "method": "전화면접",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19663",
+   "nttId": "19663",
+   "results": [
+    {
+     "label": "청년 고용",
+     "value": 73.0
+    },
+    {
+     "label": "정년 연장",
+     "value": 18.0
+    },
+    {
+     "label": "모름·무응답",
+     "value": 9.0
+    }
+   ]
   }
  ],
  "issues_checked": [
@@ -85447,6 +86135,9 @@
   "19656",
   "19657",
   "19658",
-  "19660"
+  "19660",
+  "19661",
+  "19662",
+  "19663"
  ]
 }
