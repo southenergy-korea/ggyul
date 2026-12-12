@@ -85494,6 +85494,295 @@
      "value": 9.0
     }
    ]
+  },
+  {
+   "topic": "선거·인물",
+   "question": "2028년 총선 투표 의향 정당",
+   "pollster": "리서치웰",
+   "start": "2026-12-09",
+   "end": "2026-12-10",
+   "n": 1000,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19664",
+   "nttId": "19664",
+   "results": [
+    {
+     "label": "국민의힘",
+     "value": 51.7
+    },
+    {
+     "label": "더불어민주당",
+     "value": 27.0
+    },
+    {
+     "label": "조국혁신당",
+     "value": 8.2
+    },
+    {
+     "label": "개혁신당",
+     "value": 2.3
+    },
+    {
+     "label": "진보당",
+     "value": 1.2
+    },
+    {
+     "label": "기타 정당",
+     "value": 2.6
+    },
+    {
+     "label": "없음",
+     "value": 4.6
+    },
+    {
+     "label": "모름·무응답",
+     "value": 2.5
+    }
+   ]
+  },
+  {
+   "topic": "선거·인물",
+   "question": "차기 대통령 적합도 (범여권)",
+   "pollster": "리서치웰",
+   "start": "2026-12-09",
+   "end": "2026-12-10",
+   "n": 1000,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19664",
+   "nttId": "19664",
+   "results": [
+    {
+     "label": "조국",
+     "value": 8.4
+    },
+    {
+     "label": "김민석",
+     "value": 8.3
+    },
+    {
+     "label": "강훈식",
+     "value": 6.9
+    },
+    {
+     "label": "정청래",
+     "value": 6.7
+    },
+    {
+     "label": "송영길",
+     "value": 5.2
+    },
+    {
+     "label": "추미애",
+     "value": 3.1
+    },
+    {
+     "label": "기타 인물",
+     "value": 16.9
+    },
+    {
+     "label": "없음",
+     "value": 37.5
+    },
+    {
+     "label": "모름·무응답",
+     "value": 6.9
+    }
+   ]
+  },
+  {
+   "topic": "선거·인물",
+   "question": "차기 대통령 적합도 (범야권)",
+   "pollster": "리서치웰",
+   "start": "2026-12-09",
+   "end": "2026-12-10",
+   "n": 1000,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19664",
+   "nttId": "19664",
+   "results": [
+    {
+     "label": "오세훈",
+     "value": 20.4
+    },
+    {
+     "label": "한동훈",
+     "value": 18.3
+    },
+    {
+     "label": "장동혁",
+     "value": 14.1
+    },
+    {
+     "label": "이진숙",
+     "value": 6.2
+    },
+    {
+     "label": "이준석",
+     "value": 2.4
+    },
+    {
+     "label": "나경원",
+     "value": 1.9
+    },
+    {
+     "label": "기타 인물",
+     "value": 7.8
+    },
+    {
+     "label": "없음",
+     "value": 25.4
+    },
+    {
+     "label": "모름·무응답",
+     "value": 3.5
+    }
+   ]
+  },
+  {
+   "topic": "경제",
+   "question": "현재 경제 상황 평가",
+   "pollster": "리서치웰",
+   "start": "2026-12-09",
+   "end": "2026-12-10",
+   "n": 1000,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19664",
+   "nttId": "19664",
+   "results": [
+    {
+     "label": "좋다(계)",
+     "value": 26.0
+    },
+    {
+     "label": "나쁘다(계)",
+     "value": 66.9
+    },
+    {
+     "label": "모름·무응답",
+     "value": 7.1
+    }
+   ]
+  },
+  {
+   "topic": "정당",
+   "question": "국민의힘 차기 당대표 적합도",
+   "pollster": "리서치웰",
+   "start": "2026-12-09",
+   "end": "2026-12-10",
+   "n": 1000,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19664",
+   "nttId": "19664",
+   "results": [
+    {
+     "label": "장동혁",
+     "value": 17.2
+    },
+    {
+     "label": "이진숙",
+     "value": 11.8
+    },
+    {
+     "label": "주진우",
+     "value": 7.1
+    },
+    {
+     "label": "안철수",
+     "value": 6.8
+    },
+    {
+     "label": "나경원",
+     "value": 6.1
+    },
+    {
+     "label": "김재섭",
+     "value": 4.0
+    },
+    {
+     "label": "그 외",
+     "value": 22.4
+    },
+    {
+     "label": "모름·무응답",
+     "value": 24.6
+    }
+   ],
+   "note": "그 외 = 기타 인물 20.1 + 권영세 2.3"
+  },
+  {
+   "topic": "정당",
+   "question": "더불어민주당 분당 가능성",
+   "pollster": "리서치웰",
+   "start": "2026-12-09",
+   "end": "2026-12-10",
+   "n": 1000,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19664",
+   "nttId": "19664",
+   "results": [
+    {
+     "label": "분당할 것",
+     "value": 32.9
+    },
+    {
+     "label": "분당하지 않을 것",
+     "value": 44.8
+    },
+    {
+     "label": "모름·무응답",
+     "value": 22.3
+    }
+   ]
+  },
+  {
+   "topic": "국정운영",
+   "question": "한준호 행안부 장관 후보자 사퇴 여부",
+   "pollster": "리서치웰",
+   "start": "2026-12-09",
+   "end": "2026-12-10",
+   "n": 1000,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19664",
+   "nttId": "19664",
+   "results": [
+    {
+     "label": "사퇴해야",
+     "value": 67.4
+    },
+    {
+     "label": "사퇴할 필요 없다",
+     "value": 23.0
+    },
+    {
+     "label": "모름·무응답",
+     "value": 9.6
+    }
+   ]
+  },
+  {
+   "topic": "사법·정치",
+   "question": "법관대표회의 집단행동(대법원장 탄핵 반대)",
+   "pollster": "리서치웰",
+   "start": "2026-12-09",
+   "end": "2026-12-10",
+   "n": 1000,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19664",
+   "nttId": "19664",
+   "results": [
+    {
+     "label": "찬성",
+     "value": 50.9
+    },
+    {
+     "label": "반대",
+     "value": 41.3
+    },
+    {
+     "label": "모름·무응답",
+     "value": 7.8
+    }
+   ]
   }
  ],
  "issues_checked": [
@@ -86177,6 +86466,7 @@
   "19660",
   "19661",
   "19662",
-  "19663"
+  "19663",
+  "19664"
  ]
 }
