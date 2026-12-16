@@ -26049,6 +26049,47 @@
    }
   },
   {
+   "pollster": "에브리리서치",
+   "start": "2026-12-11",
+   "end": "2026-12-12",
+   "n": 1000,
+   "method": "무선ARS",
+   "approve": 33.4,
+   "disapprove": 63.0,
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19666",
+   "sponsor": "에브리뉴스",
+   "crosstabs": {
+    "성별": {
+     "남성": 29.7,
+     "여성": 37.1
+    },
+    "연령": {
+     "18~29세": 25.4,
+     "30대": 27.5,
+     "40대": 38.1,
+     "50대": 32.3,
+     "60대": 35.7,
+     "70세 이상": 39.8
+    },
+    "지역": {
+     "서울": 36.8,
+     "인천·경기": 33.3,
+     "광주·전라": 47.0,
+     "대구·경북": 29.7,
+     "부산·울산·경남": 23.4,
+     "강원·제주": 32.0
+    },
+    "지지정당": {
+     "더불어민주당": 79.1,
+     "국민의힘": 3.3,
+     "조국혁신당": 19.5,
+     "진보당": 65.2,
+     "개혁신당": 3.0,
+     "무당층": 17.2
+    }
+   }
+  },
+  {
    "pollster": "여론조사꽃",
    "start": "2026-12-11",
    "end": "2026-12-12",
@@ -80101,6 +80142,87 @@
    }
   },
   {
+   "pollster": "에브리리서치",
+   "start": "2026-12-11",
+   "end": "2026-12-12",
+   "n": 1000,
+   "method": "무선ARS",
+   "values": {
+    "더불어민주당": 32.6,
+    "국민의힘": 34.2,
+    "조국혁신당": 6.9,
+    "진보당": 1.6,
+    "개혁신당": 2.9,
+    "무당층": 17.2
+   },
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19666",
+   "sponsor": "에브리뉴스",
+   "crosstabs": {
+    "성별": {
+     "남성": {
+      "더불어민주당": 27.9,
+      "국민의힘": 37.6
+     },
+     "여성": {
+      "더불어민주당": 37.3,
+      "국민의힘": 30.9
+     }
+    },
+    "연령": {
+     "18~29세": {
+      "더불어민주당": 26.2,
+      "국민의힘": 42.6
+     },
+     "30대": {
+      "더불어민주당": 27.1,
+      "국민의힘": 29.4
+     },
+     "40대": {
+      "더불어민주당": 38.6,
+      "국민의힘": 28.4
+     },
+     "50대": {
+      "더불어민주당": 31.4,
+      "국민의힘": 27.7
+     },
+     "60대": {
+      "더불어민주당": 36.3,
+      "국민의힘": 36.1
+     },
+     "70세 이상": {
+      "더불어민주당": 34.6,
+      "국민의힘": 42.7
+     }
+    },
+    "지역": {
+     "서울": {
+      "더불어민주당": 35.8,
+      "국민의힘": 33.6
+     },
+     "인천·경기": {
+      "더불어민주당": 31.1,
+      "국민의힘": 33.7
+     },
+     "광주·전라": {
+      "더불어민주당": 46.1,
+      "국민의힘": 19.4
+     },
+     "대구·경북": {
+      "더불어민주당": 27.8,
+      "국민의힘": 42.4
+     },
+     "부산·울산·경남": {
+      "더불어민주당": 25.8,
+      "국민의힘": 40.5
+     },
+     "강원·제주": {
+      "더불어민주당": 28.7,
+      "국민의힘": 33.8
+     }
+    }
+   }
+  },
+  {
    "pollster": "여론조사꽃",
    "start": "2026-12-11",
    "end": "2026-12-12",
@@ -86286,6 +86408,360 @@
      "value": 7.8
     }
    ]
+  },
+  {
+   "topic": "정당",
+   "question": "민주당·조국혁신당 합당",
+   "pollster": "여론조사꽃 (ARS)",
+   "start": "2026-12-11",
+   "end": "2026-12-12",
+   "n": 1006,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19668",
+   "nttId": "19668",
+   "results": [
+    {
+     "label": "찬성",
+     "value": 26.2
+    },
+    {
+     "label": "반대",
+     "value": 51.1
+    },
+    {
+     "label": "모름·무응답",
+     "value": 22.7
+    }
+   ]
+  },
+  {
+   "topic": "국정운영",
+   "question": "한준호 행정안전부 장관 임명",
+   "pollster": "여론조사꽃 (ARS)",
+   "start": "2026-12-11",
+   "end": "2026-12-12",
+   "n": 1006,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19668",
+   "nttId": "19668",
+   "results": [
+    {
+     "label": "찬성",
+     "value": 19.5
+    },
+    {
+     "label": "반대",
+     "value": 68.8
+    },
+    {
+     "label": "모름·무응답",
+     "value": 11.8
+    }
+   ]
+  },
+  {
+   "topic": "사법·정치",
+   "question": "한강버스 금품 의혹 수사 필요성",
+   "pollster": "여론조사꽃 (ARS)",
+   "start": "2026-12-11",
+   "end": "2026-12-12",
+   "n": 1006,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19668",
+   "nttId": "19668",
+   "results": [
+    {
+     "label": "필요",
+     "value": 51.0
+    },
+    {
+     "label": "불필요",
+     "value": 30.3
+    },
+    {
+     "label": "모름·무응답",
+     "value": 18.7
+    }
+   ]
+  },
+  {
+   "topic": "사법·정치",
+   "question": "조희대 대법원장 탄핵",
+   "pollster": "여론조사꽃 (ARS)",
+   "start": "2026-12-11",
+   "end": "2026-12-12",
+   "n": 1006,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19668",
+   "nttId": "19668",
+   "results": [
+    {
+     "label": "찬성",
+     "value": 40.3
+    },
+    {
+     "label": "반대",
+     "value": 53.7
+    },
+    {
+     "label": "모름·무응답",
+     "value": 6.0
+    }
+   ]
+  },
+  {
+   "topic": "정당",
+   "question": "민주당·조국혁신당 합당",
+   "pollster": "여론조사꽃 (전화면접)",
+   "start": "2026-12-11",
+   "end": "2026-12-12",
+   "n": 1008,
+   "method": "전화면접",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19667",
+   "nttId": "19667",
+   "results": [
+    {
+     "label": "찬성",
+     "value": 31.9
+    },
+    {
+     "label": "반대",
+     "value": 52.4
+    },
+    {
+     "label": "모름·무응답",
+     "value": 15.8
+    }
+   ]
+  },
+  {
+   "topic": "국정운영",
+   "question": "한준호 행정안전부 장관 임명",
+   "pollster": "여론조사꽃 (전화면접)",
+   "start": "2026-12-11",
+   "end": "2026-12-12",
+   "n": 1008,
+   "method": "전화면접",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19667",
+   "nttId": "19667",
+   "results": [
+    {
+     "label": "찬성",
+     "value": 21.2
+    },
+    {
+     "label": "반대",
+     "value": 68.3
+    },
+    {
+     "label": "모름·무응답",
+     "value": 10.5
+    }
+   ]
+  },
+  {
+   "topic": "사법·정치",
+   "question": "한강버스 금품 의혹 수사 필요성",
+   "pollster": "여론조사꽃 (전화면접)",
+   "start": "2026-12-11",
+   "end": "2026-12-12",
+   "n": 1008,
+   "method": "전화면접",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19667",
+   "nttId": "19667",
+   "results": [
+    {
+     "label": "필요",
+     "value": 72.0
+    },
+    {
+     "label": "불필요",
+     "value": 21.8
+    },
+    {
+     "label": "모름·무응답",
+     "value": 6.2
+    }
+   ]
+  },
+  {
+   "topic": "사법·정치",
+   "question": "조희대 대법원장 탄핵",
+   "pollster": "여론조사꽃 (전화면접)",
+   "start": "2026-12-11",
+   "end": "2026-12-12",
+   "n": 1008,
+   "method": "전화면접",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19667",
+   "nttId": "19667",
+   "results": [
+    {
+     "label": "찬성",
+     "value": 44.5
+    },
+    {
+     "label": "반대",
+     "value": 50.0
+    },
+    {
+     "label": "모름·무응답",
+     "value": 5.4
+    }
+   ]
+  },
+  {
+   "topic": "사법·정치",
+   "question": "집권여당·정부의 사법부 독립 침해 여부",
+   "pollster": "여론조사공정",
+   "start": "2026-12-13",
+   "end": "2026-12-14",
+   "n": 1003,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19672",
+   "nttId": "19672",
+   "results": [
+    {
+     "label": "침해한다(계)",
+     "value": 61.7
+    },
+    {
+     "label": "보장한다(계)",
+     "value": 32.6
+    },
+    {
+     "label": "모름·무응답",
+     "value": 5.8
+    }
+   ]
+  },
+  {
+   "topic": "사법·정치",
+   "question": "조희대 대법원장 탄핵",
+   "pollster": "여론조사공정",
+   "start": "2026-12-13",
+   "end": "2026-12-14",
+   "n": 1003,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19672",
+   "nttId": "19672",
+   "results": [
+    {
+     "label": "반대",
+     "value": 61.5
+    },
+    {
+     "label": "찬성",
+     "value": 34.9
+    },
+    {
+     "label": "모름·무응답",
+     "value": 3.7
+    }
+   ]
+  },
+  {
+   "topic": "국정운영",
+   "question": "한준호 행정안전부 장관 적절성",
+   "pollster": "여론조사공정",
+   "start": "2026-12-13",
+   "end": "2026-12-14",
+   "n": 1003,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19672",
+   "nttId": "19672",
+   "results": [
+    {
+     "label": "적절",
+     "value": 16.9
+    },
+    {
+     "label": "부적절",
+     "value": 77.7
+    },
+    {
+     "label": "모름·무응답",
+     "value": 5.4
+    }
+   ]
+  },
+  {
+   "topic": "국정운영",
+   "question": "강유정 문화체육부장관 적절성",
+   "pollster": "여론조사공정",
+   "start": "2026-12-13",
+   "end": "2026-12-14",
+   "n": 1003,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19672",
+   "nttId": "19672",
+   "results": [
+    {
+     "label": "적절",
+     "value": 24.4
+    },
+    {
+     "label": "부적절",
+     "value": 67.8
+    },
+    {
+     "label": "모름·무응답",
+     "value": 7.7
+    }
+   ]
+  },
+  {
+   "topic": "외교·안보",
+   "question": "한반도 전쟁 승리에 유리한 작전권",
+   "pollster": "여론조사공정",
+   "start": "2026-12-13",
+   "end": "2026-12-14",
+   "n": 1003,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19672",
+   "nttId": "19672",
+   "results": [
+    {
+     "label": "미국 보유",
+     "value": 55.0
+    },
+    {
+     "label": "한국 보유",
+     "value": 36.4
+    },
+    {
+     "label": "모름·무응답",
+     "value": 8.5
+    }
+   ]
+  },
+  {
+   "topic": "사법·정치",
+   "question": "중지된 이재명 대통령 재판 진행",
+   "pollster": "여론조사공정",
+   "start": "2026-12-13",
+   "end": "2026-12-14",
+   "n": 1003,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19672",
+   "nttId": "19672",
+   "results": [
+    {
+     "label": "지금 바로 진행",
+     "value": 51.2
+    },
+    {
+     "label": "임기 후 진행",
+     "value": 25.1
+    },
+    {
+     "label": "공소 취소",
+     "value": 21.6
+    },
+    {
+     "label": "모름·무응답",
+     "value": 2.2
+    }
+   ]
   }
  ],
  "issues_checked": [
@@ -86971,6 +87447,9 @@
   "19662",
   "19663",
   "19664",
-  "19665"
+  "19665",
+  "19668",
+  "19667",
+  "19672"
  ]
 }
