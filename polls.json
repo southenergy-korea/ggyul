@@ -87100,6 +87100,371 @@
      "value": 3.8
     }
    ]
+  },
+  {
+   "topic": "국정운영",
+   "question": "한준호 행정안전부 장관 후보자 적합성",
+   "pollster": "한길리서치",
+   "start": "2026-12-12",
+   "end": "2026-12-14",
+   "n": 1000,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19674",
+   "nttId": "19674",
+   "results": [
+    {
+     "label": "적합(계)",
+     "value": 19.8
+    },
+    {
+     "label": "부적합(계)",
+     "value": 75.5
+    },
+    {
+     "label": "모름·무응답",
+     "value": 4.8
+    }
+   ]
+  },
+  {
+   "topic": "사법·정치",
+   "question": "조희대 대법원장 탄핵",
+   "pollster": "한길리서치",
+   "start": "2026-12-12",
+   "end": "2026-12-14",
+   "n": 1000,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19674",
+   "nttId": "19674",
+   "results": [
+    {
+     "label": "찬성(계)",
+     "value": 34.0
+    },
+    {
+     "label": "반대(계)",
+     "value": 63.1
+    },
+    {
+     "label": "모름·무응답",
+     "value": 2.8
+    }
+   ]
+  },
+  {
+   "topic": "사법·정치",
+   "question": "조희대 대법원장 탄핵소추의 주된 이유",
+   "pollster": "한길리서치",
+   "start": "2026-12-12",
+   "end": "2026-12-14",
+   "n": 1000,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19674",
+   "nttId": "19674",
+   "results": [
+    {
+     "label": "헌법·법률 위반 책임",
+     "value": 31.4
+    },
+    {
+     "label": "대법원 판결 반발 등 정치적 이유",
+     "value": 54.8
+    },
+    {
+     "label": "기타",
+     "value": 9.0
+    },
+    {
+     "label": "모름·무응답",
+     "value": 4.8
+    }
+   ]
+  },
+  {
+   "topic": "사법·정치",
+   "question": "헌재의 조희대 대법원장 탄핵심판 결정",
+   "pollster": "한길리서치",
+   "start": "2026-12-12",
+   "end": "2026-12-14",
+   "n": 1000,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19674",
+   "nttId": "19674",
+   "results": [
+    {
+     "label": "파면해야 한다",
+     "value": 35.6
+    },
+    {
+     "label": "파면해선 안 된다",
+     "value": 59.5
+    },
+    {
+     "label": "모름·무응답",
+     "value": 4.9
+    }
+   ]
+  },
+  {
+   "topic": "사회",
+   "question": "법정 정년 60세→65세 단계적 상향",
+   "pollster": "한길리서치",
+   "start": "2026-12-12",
+   "end": "2026-12-14",
+   "n": 1000,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19674",
+   "nttId": "19674",
+   "results": [
+    {
+     "label": "찬성(계)",
+     "value": 59.5
+    },
+    {
+     "label": "반대(계)",
+     "value": 31.6
+    },
+    {
+     "label": "모름·무응답",
+     "value": 9.0
+    }
+   ]
+  },
+  {
+   "topic": "사회",
+   "question": "정년연장이 청년 일자리에 미칠 영향",
+   "pollster": "한길리서치",
+   "start": "2026-12-12",
+   "end": "2026-12-14",
+   "n": 1000,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19674",
+   "nttId": "19674",
+   "results": [
+    {
+     "label": "줄어들 것",
+     "value": 42.3
+    },
+    {
+     "label": "별 영향 없을 것",
+     "value": 46.4
+    },
+    {
+     "label": "늘어날 것",
+     "value": 4.7
+    },
+    {
+     "label": "모름·무응답",
+     "value": 6.6
+    }
+   ]
+  },
+  {
+   "topic": "선거·인물",
+   "question": "차기 대통령 적합도",
+   "pollster": "조원씨앤아이",
+   "start": "2026-12-12",
+   "end": "2026-12-14",
+   "n": 2001,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19673",
+   "nttId": "19673",
+   "results": [
+    {
+     "label": "오세훈",
+     "value": 21.0
+    },
+    {
+     "label": "장동혁",
+     "value": 14.7
+    },
+    {
+     "label": "한동훈",
+     "value": 14.4
+    },
+    {
+     "label": "조국",
+     "value": 10.1
+    },
+    {
+     "label": "김민석",
+     "value": 9.6
+    },
+    {
+     "label": "정청래",
+     "value": 5.2
+    },
+    {
+     "label": "그 외",
+     "value": 13.2
+    },
+    {
+     "label": "없음",
+     "value": 9.4
+    },
+    {
+     "label": "모름·무응답",
+     "value": 2.3
+    }
+   ],
+   "note": "그 외 = 송영길 4.7 + 김부겸 3.5 + 이준석 2.3 + 그 외 인물 2.7"
+  },
+  {
+   "topic": "국정운영",
+   "question": "한준호 행정안전부 장관 후보자 적합성",
+   "pollster": "조원씨앤아이",
+   "start": "2026-12-12",
+   "end": "2026-12-14",
+   "n": 2001,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19673",
+   "nttId": "19673",
+   "results": [
+    {
+     "label": "적합(계)",
+     "value": 19.7
+    },
+    {
+     "label": "부적합(계)",
+     "value": 75.8
+    },
+    {
+     "label": "모름·무응답",
+     "value": 4.5
+    }
+   ]
+  },
+  {
+   "topic": "사회",
+   "question": "촉법소년 연령 만 14세→13세 하향",
+   "pollster": "조원씨앤아이",
+   "start": "2026-12-12",
+   "end": "2026-12-14",
+   "n": 2001,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19673",
+   "nttId": "19673",
+   "results": [
+    {
+     "label": "찬성(계)",
+     "value": 86.4
+    },
+    {
+     "label": "반대(계)",
+     "value": 9.9
+    },
+    {
+     "label": "모름·무응답",
+     "value": 3.8
+    }
+   ]
+  },
+  {
+   "topic": "경제",
+   "question": "수출 호황이 가계 살림에 주는 영향",
+   "pollster": "조원씨앤아이",
+   "start": "2026-12-12",
+   "end": "2026-12-14",
+   "n": 2001,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19673",
+   "nttId": "19673",
+   "results": [
+    {
+     "label": "긍정적(계)",
+     "value": 23.1
+    },
+    {
+     "label": "영향 없음",
+     "value": 55.4
+    },
+    {
+     "label": "부정적(계)",
+     "value": 18.4
+    },
+    {
+     "label": "모름·무응답",
+     "value": 3.1
+    }
+   ]
+  },
+  {
+   "topic": "경제",
+   "question": "수출 호황의 경제적 혜택 주 수혜 대상",
+   "pollster": "조원씨앤아이",
+   "start": "2026-12-12",
+   "end": "2026-12-14",
+   "n": 2001,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19673",
+   "nttId": "19673",
+   "results": [
+    {
+     "label": "대기업·수출기업",
+     "value": 34.9
+    },
+    {
+     "label": "정부·국가재정",
+     "value": 32.3
+    },
+    {
+     "label": "협력업체·관련 산업",
+     "value": 13.4
+    },
+    {
+     "label": "일반 국민·가계",
+     "value": 4.5
+    },
+    {
+     "label": "기타",
+     "value": 6.1
+    },
+    {
+     "label": "모름·무응답",
+     "value": 8.8
+    }
+   ]
+  },
+  {
+   "topic": "경제",
+   "question": "체감 경기 개선 최우선 과제",
+   "pollster": "조원씨앤아이",
+   "start": "2026-12-12",
+   "end": "2026-12-14",
+   "n": 2001,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19673",
+   "nttId": "19673",
+   "results": [
+    {
+     "label": "물가·생활비 안정",
+     "value": 29.9
+    },
+    {
+     "label": "주택가격·전월세 안정",
+     "value": 20.4
+    },
+    {
+     "label": "일자리·임금 개선",
+     "value": 15.2
+    },
+    {
+     "label": "소득 격차 완화",
+     "value": 13.0
+    },
+    {
+     "label": "대출이자 완화",
+     "value": 11.9
+    },
+    {
+     "label": "기타",
+     "value": 5.4
+    },
+    {
+     "label": "모름·무응답",
+     "value": 4.2
+    }
+   ]
   }
  ],
  "issues_checked": [
@@ -87789,6 +88154,8 @@
   "19668",
   "19667",
   "19672",
-  "19666"
+  "19666",
+  "19674",
+  "19673"
  ]
 }
