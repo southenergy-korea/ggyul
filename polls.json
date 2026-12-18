@@ -87723,6 +87723,272 @@
      "value": 4.2
     }
    ]
+  },
+  {
+   "topic": "선거·인물",
+   "question": "차기 대통령 적합도",
+   "pollster": "코리아정보리서치",
+   "start": "2026-12-14",
+   "end": "2026-12-15",
+   "n": 1001,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19677",
+   "nttId": "19677",
+   "results": [
+    {
+     "label": "오세훈",
+     "value": 21.0
+    },
+    {
+     "label": "한동훈",
+     "value": 15.3
+    },
+    {
+     "label": "장동혁",
+     "value": 12.9
+    },
+    {
+     "label": "김민석",
+     "value": 10.0
+    },
+    {
+     "label": "조국",
+     "value": 8.1
+    },
+    {
+     "label": "이진숙",
+     "value": 7.9
+    },
+    {
+     "label": "그 외",
+     "value": 7.6
+    },
+    {
+     "label": "없음",
+     "value": 12.4
+    },
+    {
+     "label": "이외 인물·모름",
+     "value": 4.7
+    }
+   ],
+   "note": "그 외 = 정청래 4.6 + 서영교 3.0"
+  },
+  {
+   "topic": "선거·인물",
+   "question": "차기 대통령 적합도 (범여권)",
+   "pollster": "코리아정보리서치",
+   "start": "2026-12-14",
+   "end": "2026-12-15",
+   "n": 1001,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19677",
+   "nttId": "19677",
+   "results": [
+    {
+     "label": "김민석",
+     "value": 12.1
+    },
+    {
+     "label": "김부겸",
+     "value": 10.5
+    },
+    {
+     "label": "조국",
+     "value": 8.4
+    },
+    {
+     "label": "정청래",
+     "value": 7.1
+    },
+    {
+     "label": "서영교",
+     "value": 3.2
+    },
+    {
+     "label": "없음",
+     "value": 49.5
+    },
+    {
+     "label": "이외 인물·모름",
+     "value": 9.2
+    }
+   ]
+  },
+  {
+   "topic": "선거·인물",
+   "question": "차기 대통령 적합도 (범야권)",
+   "pollster": "코리아정보리서치",
+   "start": "2026-12-14",
+   "end": "2026-12-15",
+   "n": 1001,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19677",
+   "nttId": "19677",
+   "results": [
+    {
+     "label": "오세훈",
+     "value": 23.8
+    },
+    {
+     "label": "한동훈",
+     "value": 16.4
+    },
+    {
+     "label": "장동혁",
+     "value": 16.1
+    },
+    {
+     "label": "이진숙",
+     "value": 8.7
+    },
+    {
+     "label": "나경원",
+     "value": 2.5
+    },
+    {
+     "label": "없음",
+     "value": 27.2
+    },
+    {
+     "label": "이외 인물·모름",
+     "value": 5.3
+    }
+   ]
+  },
+  {
+   "topic": "사법·정치",
+   "question": "조희대 대법원장 탄핵소추안 가결 평가",
+   "pollster": "코리아정보리서치",
+   "start": "2026-12-14",
+   "end": "2026-12-15",
+   "n": 1001,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19677",
+   "nttId": "19677",
+   "results": [
+    {
+     "label": "적절(계)",
+     "value": 31.5
+    },
+    {
+     "label": "부적절(계)",
+     "value": 65.2
+    },
+    {
+     "label": "모름·무응답",
+     "value": 3.4
+    }
+   ]
+  },
+  {
+   "topic": "사법·정치",
+   "question": "삼권분립 작동 평가",
+   "pollster": "코리아정보리서치",
+   "start": "2026-12-14",
+   "end": "2026-12-15",
+   "n": 1001,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19677",
+   "nttId": "19677",
+   "results": [
+    {
+     "label": "긍정(계)",
+     "value": 19.2
+    },
+    {
+     "label": "부정(계)",
+     "value": 77.3
+    },
+    {
+     "label": "모름·무응답",
+     "value": 3.6
+    }
+   ],
+   "note": "잘 이뤄짐/잘 이뤄지지 않음"
+  },
+  {
+   "topic": "사법·정치",
+   "question": "조희대 대법원장 탄핵",
+   "pollster": "미디어토마토",
+   "start": "2026-12-14",
+   "end": "2026-12-15",
+   "n": 1032,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19676",
+   "nttId": "19676",
+   "results": [
+    {
+     "label": "찬성",
+     "value": 34.2
+    },
+    {
+     "label": "반대",
+     "value": 60.1
+    },
+    {
+     "label": "모름·무응답",
+     "value": 5.7
+    }
+   ]
+  },
+  {
+   "topic": "국정운영",
+   "question": "한준호 행정안전부 장관 임명",
+   "pollster": "미디어토마토",
+   "start": "2026-12-14",
+   "end": "2026-12-15",
+   "n": 1032,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19676",
+   "nttId": "19676",
+   "results": [
+    {
+     "label": "찬성",
+     "value": 21.2
+    },
+    {
+     "label": "반대",
+     "value": 71.7
+    },
+    {
+     "label": "모름·무응답",
+     "value": 7.1
+    }
+   ]
+  },
+  {
+   "topic": "정당",
+   "question": "민주당 갈등 책임 순위",
+   "pollster": "미디어토마토",
+   "start": "2026-12-14",
+   "end": "2026-12-15",
+   "n": 1032,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19676",
+   "nttId": "19676",
+   "results": [
+    {
+     "label": "이재명",
+     "value": 45.0
+    },
+    {
+     "label": "김민석",
+     "value": 21.3
+    },
+    {
+     "label": "정청래",
+     "value": 15.8
+    },
+    {
+     "label": "유시민",
+     "value": 8.1
+    },
+    {
+     "label": "모름·무응답",
+     "value": 9.8
+    }
+   ]
   }
  ],
  "issues_checked": [
@@ -88414,6 +88680,8 @@
   "19672",
   "19666",
   "19674",
-  "19673"
+  "19673",
+  "19677",
+  "19676"
  ]
 }
