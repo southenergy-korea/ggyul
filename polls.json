@@ -87989,6 +87989,57 @@
      "value": 9.8
     }
    ]
+  },
+  {
+   "pollster": "제로투원파트너스",
+   "start": "2026-12-16",
+   "end": "2026-12-17",
+   "n": 1004,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19679",
+   "nttId": "19679",
+   "topic": "사법·정치",
+   "question": "조희대 대법원장 직무 수행 평가",
+   "results": [
+    {
+     "label": "긍정(계)",
+     "value": 51.1
+    },
+    {
+     "label": "부정(계)",
+     "value": 41.1
+    },
+    {
+     "label": "모름·무응답",
+     "value": 7.8
+    }
+   ],
+   "note": "긍정 = 매우 잘함 24.1 + 잘하는 편 27.0, 부정 = 잘못하는 편 10.6 + 매우 잘못 30.5"
+  },
+  {
+   "pollster": "제로투원파트너스",
+   "start": "2026-12-16",
+   "end": "2026-12-17",
+   "n": 1004,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19679",
+   "nttId": "19679",
+   "topic": "사법·정치",
+   "question": "조희대 대법원장 탄핵심판 결정",
+   "results": [
+    {
+     "label": "탄핵 인용(파면)",
+     "value": 33.6
+    },
+    {
+     "label": "탄핵 기각",
+     "value": 61.4
+    },
+    {
+     "label": "모름·무응답",
+     "value": 5.0
+    }
+   ]
   }
  ],
  "issues_checked": [
@@ -88682,6 +88733,7 @@
   "19674",
   "19673",
   "19677",
-  "19676"
+  "19676",
+  "19679"
  ]
 }
