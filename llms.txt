@@ -2,7 +2,7 @@
 
 > 중앙선거여론조사심의위원회(nesdc.go.kr)에 등록된 전국 여론조사를 모아 대통령 국정수행 평가, 정당 지지율, 주요 쟁점 여론의 평균을 매일 갱신하는 사이트입니다.
 
-## 오늘의 평균 (2026년 12월 20일 기준)
+## 오늘의 평균 (2026년 12월 21일 기준)
 - 대통령 국정수행 평가: 긍정 35.4%, 부정 61.0% (한 달 전 긍정 38.0%)
 - 정당 지지율: 더불어민주당 33.7%, 국민의힘 39.0%, 조국혁신당 6.1%, 개혁신당 2.2%, 진보당 1.2%, 무당층 15.7%
 - 집계 대상: 2025년 6월 이후 등록된 전국 조사 629건
@@ -22,7 +22,7 @@
 - 정당 지지율: https://ggyul.com/party/
 - 이슈 여론: https://ggyul.com/issues/ (전체 목록 https://ggyul.com/issues/all/)
 - 조사기관별: https://ggyul.com/pollster/
-- 오늘의 브리핑: https://ggyul.com/brief/2026-12-20/ (이미지 https://ggyul.com/brief/20261220.png)
+- 오늘의 브리핑: https://ggyul.com/brief/2026-12-21/ (이미지 https://ggyul.com/brief/20261221.png)
 - 원자료(JSON): https://ggyul.com/polls.json
 
 ## 출처
