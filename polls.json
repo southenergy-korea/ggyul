@@ -88694,6 +88694,206 @@
      "value": 9
     }
    ]
+  },
+  {
+   "topic": "외교·안보",
+   "question": "미국 영공·기지 사용 요구 대응",
+   "pollster": "여론조사꽃 (ARS)",
+   "start": "2026-12-18",
+   "end": "2026-12-19",
+   "n": 1005,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19684",
+   "nttId": "19684",
+   "results": [
+    {
+     "label": "거부해야 한다",
+     "value": 35.5
+    },
+    {
+     "label": "수용해야 한다",
+     "value": 36.7
+    },
+    {
+     "label": "모름·무응답",
+     "value": 27.8
+    }
+   ]
+  },
+  {
+   "topic": "사법·정치",
+   "question": "법관징계법 개정(정치관여 징계·해임)",
+   "pollster": "여론조사꽃 (ARS)",
+   "start": "2026-12-18",
+   "end": "2026-12-19",
+   "n": 1005,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19684",
+   "nttId": "19684",
+   "results": [
+    {
+     "label": "찬성(계)",
+     "value": 38.6
+    },
+    {
+     "label": "반대(계)",
+     "value": 54.7
+    },
+    {
+     "label": "모름·무응답",
+     "value": 6.6
+    }
+   ]
+  },
+  {
+   "topic": "사법·정치",
+   "question": "조희대 탄핵심판 변호인단 선임",
+   "pollster": "여론조사꽃 (ARS)",
+   "start": "2026-12-18",
+   "end": "2026-12-19",
+   "n": 1005,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19684",
+   "nttId": "19684",
+   "results": [
+    {
+     "label": "전관예우·이해충돌 우려, 부적절",
+     "value": 42.2
+    },
+    {
+     "label": "정당한 방어권 행사, 문제없다",
+     "value": 50.3
+    },
+    {
+     "label": "모름·무응답",
+     "value": 7.5
+    }
+   ]
+  },
+  {
+   "topic": "사법·정치",
+   "question": "조희대 대법원장 탄핵",
+   "pollster": "여론조사꽃 (ARS)",
+   "start": "2026-12-18",
+   "end": "2026-12-19",
+   "n": 1005,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19684",
+   "nttId": "19684",
+   "results": [
+    {
+     "label": "찬성",
+     "value": 36.6
+    },
+    {
+     "label": "반대",
+     "value": 59.0
+    },
+    {
+     "label": "모름·무응답",
+     "value": 4.4
+    }
+   ]
+  },
+  {
+   "topic": "외교·안보",
+   "question": "미국 영공·기지 사용 요구 대응",
+   "pollster": "여론조사꽃 (전화면접)",
+   "start": "2026-12-18",
+   "end": "2026-12-19",
+   "n": 1001,
+   "method": "전화면접",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19683",
+   "nttId": "19683",
+   "results": [
+    {
+     "label": "거부해야 한다",
+     "value": 51.9
+    },
+    {
+     "label": "수용해야 한다",
+     "value": 40.0
+    },
+    {
+     "label": "모름·무응답",
+     "value": 8.1
+    }
+   ]
+  },
+  {
+   "topic": "사법·정치",
+   "question": "법관징계법 개정(정치관여 징계·해임)",
+   "pollster": "여론조사꽃 (전화면접)",
+   "start": "2026-12-18",
+   "end": "2026-12-19",
+   "n": 1001,
+   "method": "전화면접",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19683",
+   "nttId": "19683",
+   "results": [
+    {
+     "label": "찬성(계)",
+     "value": 42.9
+    },
+    {
+     "label": "반대(계)",
+     "value": 53.4
+    },
+    {
+     "label": "모름·무응답",
+     "value": 3.7
+    }
+   ]
+  },
+  {
+   "topic": "사법·정치",
+   "question": "조희대 탄핵심판 변호인단 선임",
+   "pollster": "여론조사꽃 (전화면접)",
+   "start": "2026-12-18",
+   "end": "2026-12-19",
+   "n": 1001,
+   "method": "전화면접",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19683",
+   "nttId": "19683",
+   "results": [
+    {
+     "label": "전관예우·이해충돌 우려, 부적절",
+     "value": 46.9
+    },
+    {
+     "label": "정당한 방어권 행사, 문제없다",
+     "value": 48.6
+    },
+    {
+     "label": "모름·무응답",
+     "value": 4.5
+    }
+   ]
+  },
+  {
+   "topic": "사법·정치",
+   "question": "조희대 대법원장 탄핵",
+   "pollster": "여론조사꽃 (전화면접)",
+   "start": "2026-12-18",
+   "end": "2026-12-19",
+   "n": 1001,
+   "method": "전화면접",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19683",
+   "nttId": "19683",
+   "results": [
+    {
+     "label": "찬성",
+     "value": 40.0
+    },
+    {
+     "label": "반대",
+     "value": 55.4
+    },
+    {
+     "label": "모름·무응답",
+     "value": 4.6
+    }
+   ]
   }
  ],
  "issues_checked": [
@@ -89390,6 +89590,8 @@
   "19676",
   "19679",
   "19680",
-  "19682"
+  "19682",
+  "19684",
+  "19683"
  ]
 }
