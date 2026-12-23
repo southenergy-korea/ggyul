@@ -89040,6 +89040,189 @@
      "value": 4.6
     }
    ]
+  },
+  {
+   "topic": "선거·인물",
+   "question": "차기 대선주자 적합도 (6인)",
+   "pollster": "한길리서치",
+   "start": "2026-12-20",
+   "end": "2026-12-21",
+   "n": 1093,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19686",
+   "nttId": "19686",
+   "results": [
+    {
+     "label": "오세훈",
+     "value": 21.8
+    },
+    {
+     "label": "한동훈",
+     "value": 14.5
+    },
+    {
+     "label": "장동혁",
+     "value": 11.5
+    },
+    {
+     "label": "김민석",
+     "value": 10.3
+    },
+    {
+     "label": "강훈식",
+     "value": 10.2
+    },
+    {
+     "label": "정청래",
+     "value": 7.6
+    },
+    {
+     "label": "기타",
+     "value": 5.8
+    },
+    {
+     "label": "없음",
+     "value": 12.1
+    },
+    {
+     "label": "모름·무응답",
+     "value": 6.2
+    }
+   ],
+   "note": "보기: 강훈식·김민석·오세훈·정청래·장동혁·한동훈 6인"
+  },
+  {
+   "topic": "국정운영",
+   "question": "한준호 행안부 장관 거취",
+   "pollster": "한길리서치",
+   "start": "2026-12-20",
+   "end": "2026-12-21",
+   "n": 1093,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19686",
+   "nttId": "19686",
+   "results": [
+    {
+     "label": "사퇴해야",
+     "value": 66.3
+    },
+    {
+     "label": "계속 수행해야",
+     "value": 25.5
+    },
+    {
+     "label": "기타",
+     "value": 3.4
+    },
+    {
+     "label": "모름·무응답",
+     "value": 4.8
+    }
+   ]
+  },
+  {
+   "topic": "사법·정치",
+   "question": "조희대 대법원장 탄핵 추진",
+   "pollster": "한길리서치",
+   "start": "2026-12-20",
+   "end": "2026-12-21",
+   "n": 1093,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19686",
+   "nttId": "19686",
+   "results": [
+    {
+     "label": "찬성(계)",
+     "value": 40.4
+    },
+    {
+     "label": "반대(계)",
+     "value": 57.0
+    },
+    {
+     "label": "모름·무응답",
+     "value": 2.6
+    }
+   ]
+  },
+  {
+   "topic": "정당",
+   "question": "국민배당 검토의 민주당 지지율 영향",
+   "pollster": "한길리서치",
+   "start": "2026-12-20",
+   "end": "2026-12-21",
+   "n": 1093,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19686",
+   "nttId": "19686",
+   "results": [
+    {
+     "label": "오를 것",
+     "value": 21.1
+    },
+    {
+     "label": "영향 없을 것",
+     "value": 34.9
+    },
+    {
+     "label": "내려갈 것",
+     "value": 35.4
+    },
+    {
+     "label": "모름·무응답",
+     "value": 8.7
+    }
+   ]
+  },
+  {
+   "topic": "정당",
+   "question": "더불어민주당 여당 역할 평가",
+   "pollster": "한길리서치",
+   "start": "2026-12-20",
+   "end": "2026-12-21",
+   "n": 1093,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19686",
+   "nttId": "19686",
+   "results": [
+    {
+     "label": "잘함(계)",
+     "value": 20.3
+    },
+    {
+     "label": "잘못함(계)",
+     "value": 76.7
+    },
+    {
+     "label": "모름·무응답",
+     "value": 3.0
+    }
+   ]
+  },
+  {
+   "topic": "정당",
+   "question": "국민의힘 야당 역할 평가",
+   "pollster": "한길리서치",
+   "start": "2026-12-20",
+   "end": "2026-12-21",
+   "n": 1093,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19686",
+   "nttId": "19686",
+   "results": [
+    {
+     "label": "잘함(계)",
+     "value": 25.7
+    },
+    {
+     "label": "잘못함(계)",
+     "value": 71.0
+    },
+    {
+     "label": "모름·무응답",
+     "value": 3.3
+    }
+   ]
   }
  ],
  "issues_checked": [
@@ -89738,6 +89921,7 @@
   "19680",
   "19682",
   "19684",
-  "19683"
+  "19683",
+  "19686"
  ]
 }
