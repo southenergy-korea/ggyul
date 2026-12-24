@@ -89344,6 +89344,136 @@
      "value": 3.3
     }
    ]
+  },
+  {
+   "topic": "경제",
+   "question": "향후 경제 전망",
+   "pollster": "KSOI",
+   "start": "2026-12-21",
+   "end": "2026-12-22",
+   "n": 1011,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19687",
+   "nttId": "19687",
+   "results": [
+    {
+     "label": "긍정(계)",
+     "value": 29.3
+    },
+    {
+     "label": "부정(계)",
+     "value": 64.9
+    },
+    {
+     "label": "모름·무응답",
+     "value": 5.8
+    }
+   ],
+   "note": "매우 좋아질 9.1 + 대체로 좋아질 20.2 / 대체로 나빠질 31.2 + 매우 나빠질 33.7"
+  },
+  {
+   "topic": "외교·안보",
+   "question": "한반도 평화 전망",
+   "pollster": "KSOI",
+   "start": "2026-12-21",
+   "end": "2026-12-22",
+   "n": 1011,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19687",
+   "nttId": "19687",
+   "results": [
+    {
+     "label": "긍정(계)",
+     "value": 28.2
+    },
+    {
+     "label": "부정(계)",
+     "value": 65.3
+    },
+    {
+     "label": "모름·무응답",
+     "value": 6.5
+    }
+   ]
+  },
+  {
+   "topic": "사법·정치",
+   "question": "조희대 대법원장 탄핵심판 결과 전망",
+   "pollster": "KSOI",
+   "start": "2026-12-21",
+   "end": "2026-12-22",
+   "n": 1011,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19687",
+   "nttId": "19687",
+   "results": [
+    {
+     "label": "인용·파면",
+     "value": 26.1
+    },
+    {
+     "label": "기각",
+     "value": 46.5
+    },
+    {
+     "label": "각하",
+     "value": 17.0
+    },
+    {
+     "label": "모름·무응답",
+     "value": 10.4
+    }
+   ]
+  },
+  {
+   "topic": "경제",
+   "question": "국민배당 찬반",
+   "pollster": "KSOI",
+   "start": "2026-12-21",
+   "end": "2026-12-22",
+   "n": 1011,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19687",
+   "nttId": "19687",
+   "results": [
+    {
+     "label": "찬성",
+     "value": 32.1
+    },
+    {
+     "label": "반대",
+     "value": 54.6
+    },
+    {
+     "label": "모름·무응답",
+     "value": 13.3
+    }
+   ]
+  },
+  {
+   "topic": "국정운영",
+   "question": "한국은행 본점 지방 이전 찬반",
+   "pollster": "KSOI",
+   "start": "2026-12-21",
+   "end": "2026-12-22",
+   "n": 1011,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19687",
+   "nttId": "19687",
+   "results": [
+    {
+     "label": "찬성",
+     "value": 39.0
+    },
+    {
+     "label": "반대",
+     "value": 48.3
+    },
+    {
+     "label": "모름·무응답",
+     "value": 12.7
+    }
+   ]
   }
  ],
  "issues_checked": [
@@ -90043,6 +90173,7 @@
   "19682",
   "19684",
   "19683",
-  "19686"
+  "19686",
+  "19687"
  ]
 }
