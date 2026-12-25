@@ -89907,6 +89907,332 @@
      "value": 3.2
     }
    ]
+  },
+  {
+   "topic": "국정운영",
+   "question": "국정운영 방향성 평가",
+   "pollster": "NBS",
+   "start": "2026-12-21",
+   "end": "2026-12-23",
+   "n": 1000,
+   "method": "전화면접",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19690",
+   "nttId": "19690",
+   "results": [
+    {
+     "label": "올바른 방향(계)",
+     "value": 36.0
+    },
+    {
+     "label": "잘못된 방향(계)",
+     "value": 57.0
+    },
+    {
+     "label": "모름·무응답",
+     "value": 7.0
+    }
+   ]
+  },
+  {
+   "topic": "국정운영",
+   "question": "정책 평가: 국민생활 안전정책",
+   "pollster": "NBS",
+   "start": "2026-12-21",
+   "end": "2026-12-23",
+   "n": 1000,
+   "method": "전화면접",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19690",
+   "nttId": "19690",
+   "results": [
+    {
+     "label": "잘함(계)",
+     "value": 45.0
+    },
+    {
+     "label": "잘못함(계)",
+     "value": 45.0
+    },
+    {
+     "label": "모름·무응답",
+     "value": 10.0
+    }
+   ]
+  },
+  {
+   "topic": "국정운영",
+   "question": "정책 평가: 노동정책",
+   "pollster": "NBS",
+   "start": "2026-12-21",
+   "end": "2026-12-23",
+   "n": 1000,
+   "method": "전화면접",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19690",
+   "nttId": "19690",
+   "results": [
+    {
+     "label": "잘함(계)",
+     "value": 35.0
+    },
+    {
+     "label": "잘못함(계)",
+     "value": 52.0
+    },
+    {
+     "label": "모름·무응답",
+     "value": 13.0
+    }
+   ]
+  },
+  {
+   "topic": "국정운영",
+   "question": "정책 평가: 교육정책",
+   "pollster": "NBS",
+   "start": "2026-12-21",
+   "end": "2026-12-23",
+   "n": 1000,
+   "method": "전화면접",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19690",
+   "nttId": "19690",
+   "results": [
+    {
+     "label": "잘함(계)",
+     "value": 35.0
+    },
+    {
+     "label": "잘못함(계)",
+     "value": 51.0
+    },
+    {
+     "label": "모름·무응답",
+     "value": 14.0
+    }
+   ],
+   "note": "반올림으로 합 100 초과"
+  },
+  {
+   "topic": "국정운영",
+   "question": "정책 평가: 연금정책",
+   "pollster": "NBS",
+   "start": "2026-12-21",
+   "end": "2026-12-23",
+   "n": 1000,
+   "method": "전화면접",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19690",
+   "nttId": "19690",
+   "results": [
+    {
+     "label": "잘함(계)",
+     "value": 37.0
+    },
+    {
+     "label": "잘못함(계)",
+     "value": 50.0
+    },
+    {
+     "label": "모름·무응답",
+     "value": 12.0
+    }
+   ],
+   "note": "반올림으로 합 99"
+  },
+  {
+   "topic": "국정운영",
+   "question": "정책 평가: 지역균형발전 정책",
+   "pollster": "NBS",
+   "start": "2026-12-21",
+   "end": "2026-12-23",
+   "n": 1000,
+   "method": "전화면접",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19690",
+   "nttId": "19690",
+   "results": [
+    {
+     "label": "잘함(계)",
+     "value": 42.0
+    },
+    {
+     "label": "잘못함(계)",
+     "value": 50.0
+    },
+    {
+     "label": "모름·무응답",
+     "value": 8.0
+    }
+   ]
+  },
+  {
+   "topic": "사법·정치",
+   "question": "조희대 대법원장 탄핵 심판 결정",
+   "pollster": "NBS",
+   "start": "2026-12-21",
+   "end": "2026-12-23",
+   "n": 1000,
+   "method": "전화면접",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19690",
+   "nttId": "19690",
+   "results": [
+    {
+     "label": "인용·파면",
+     "value": 31.0
+    },
+    {
+     "label": "기각·직무복귀",
+     "value": 56.0
+    },
+    {
+     "label": "모름·무응답",
+     "value": 14.0
+    }
+   ],
+   "note": "반올림으로 합 101"
+  },
+  {
+   "topic": "경제",
+   "question": "한국은행 본점 지방 이전",
+   "pollster": "NBS",
+   "start": "2026-12-21",
+   "end": "2026-12-23",
+   "n": 1000,
+   "method": "전화면접",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19690",
+   "nttId": "19690",
+   "results": [
+    {
+     "label": "찬성",
+     "value": 38.0
+    },
+    {
+     "label": "반대",
+     "value": 47.0
+    },
+    {
+     "label": "모름·무응답",
+     "value": 15.0
+    }
+   ]
+  },
+  {
+   "topic": "사회",
+   "question": "우리 사회 우선 해결 과제",
+   "pollster": "NBS",
+   "start": "2026-12-21",
+   "end": "2026-12-23",
+   "n": 1000,
+   "method": "전화면접",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19690",
+   "nttId": "19690",
+   "results": [
+    {
+     "label": "고용창출·경제회복",
+     "value": 27.0
+    },
+    {
+     "label": "부동산·주거안정",
+     "value": 21.0
+    },
+    {
+     "label": "권력기관 개혁",
+     "value": 16.0
+    },
+    {
+     "label": "경제적 양극화 해소",
+     "value": 14.0
+    },
+    {
+     "label": "복지 증진·삶의 질 개선",
+     "value": 8.0
+    },
+    {
+     "label": "북핵 문제 해결·남북관계 개선",
+     "value": 4.0
+    },
+    {
+     "label": "그 외",
+     "value": 5.0
+    },
+    {
+     "label": "모름·무응답",
+     "value": 6.0
+    }
+   ],
+   "note": "그 외 = 교육불평등 해소 3 + 재난대비·안전강화 2; 반올림으로 합 101"
+  },
+  {
+   "topic": "사회",
+   "question": "결혼이민자 호감도",
+   "pollster": "NBS",
+   "start": "2026-12-21",
+   "end": "2026-12-23",
+   "n": 1000,
+   "method": "전화면접",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19690",
+   "nttId": "19690",
+   "results": [
+    {
+     "label": "호감(계)",
+     "value": 60.0
+    },
+    {
+     "label": "비호감(계)",
+     "value": 33.0
+    },
+    {
+     "label": "모름·무응답",
+     "value": 7.0
+    }
+   ]
+  },
+  {
+   "topic": "사회",
+   "question": "취업·사업 이민자 호감도",
+   "pollster": "NBS",
+   "start": "2026-12-21",
+   "end": "2026-12-23",
+   "n": 1000,
+   "method": "전화면접",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19690",
+   "nttId": "19690",
+   "results": [
+    {
+     "label": "호감(계)",
+     "value": 55.0
+    },
+    {
+     "label": "비호감(계)",
+     "value": 38.0
+    },
+    {
+     "label": "모름·무응답",
+     "value": 8.0
+    }
+   ],
+   "note": "반올림으로 합 101"
+  },
+  {
+   "topic": "사회",
+   "question": "난민 호감도",
+   "pollster": "NBS",
+   "start": "2026-12-21",
+   "end": "2026-12-23",
+   "n": 1000,
+   "method": "전화면접",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19690",
+   "nttId": "19690",
+   "results": [
+    {
+     "label": "호감(계)",
+     "value": 41.0
+    },
+    {
+     "label": "비호감(계)",
+     "value": 48.0
+    },
+    {
+     "label": "모름·무응답",
+     "value": 10.0
+    }
+   ],
+   "note": "반올림으로 합 99"
   }
  ],
  "issues_checked": [
@@ -90608,6 +90934,7 @@
   "19683",
   "19686",
   "19687",
-  "19689"
+  "19689",
+  "19690"
  ]
 }
