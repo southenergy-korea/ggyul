@@ -90615,6 +90615,207 @@
     }
    ],
    "note": "반올림으로 합 99"
+  },
+  {
+   "topic": "선거·인물",
+   "question": "총선 정당 후보 투표 의향",
+   "pollster": "여론조사꽃 (전화면접)",
+   "start": "2026-12-25",
+   "end": "2026-12-26",
+   "n": 1002,
+   "method": "전화면접",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19694",
+   "nttId": "19694",
+   "results": [
+    {
+     "label": "더불어민주당",
+     "value": 25.8
+    },
+    {
+     "label": "국민의힘",
+     "value": 38.6
+    },
+    {
+     "label": "조국혁신당",
+     "value": 6.0
+    },
+    {
+     "label": "진보당",
+     "value": 1.3
+    },
+    {
+     "label": "개혁신당",
+     "value": 1.9
+    },
+    {
+     "label": "기타 정당·무소속",
+     "value": 5.1
+    },
+    {
+     "label": "투표할 후보 없음",
+     "value": 17.1
+    },
+    {
+     "label": "모름·무응답",
+     "value": 4.2
+    }
+   ],
+   "note": "내일 국회의원 선거라면"
+  },
+  {
+   "topic": "경제",
+   "question": "내년 가정 경제 상황 전망",
+   "pollster": "여론조사꽃 (전화면접)",
+   "start": "2026-12-25",
+   "end": "2026-12-26",
+   "n": 1002,
+   "method": "전화면접",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19694",
+   "nttId": "19694",
+   "results": [
+    {
+     "label": "좋아질 것",
+     "value": 13.1
+    },
+    {
+     "label": "나빠질 것",
+     "value": 39.8
+    },
+    {
+     "label": "이전과 비슷",
+     "value": 45.8
+    },
+    {
+     "label": "모름·무응답",
+     "value": 1.2
+    }
+   ]
+  },
+  {
+   "topic": "사법·정치",
+   "question": "조희대 대법원장 탄핵",
+   "pollster": "여론조사꽃 (전화면접)",
+   "start": "2026-12-25",
+   "end": "2026-12-26",
+   "n": 1002,
+   "method": "전화면접",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19694",
+   "nttId": "19694",
+   "results": [
+    {
+     "label": "찬성",
+     "value": 37.4
+    },
+    {
+     "label": "반대",
+     "value": 57.5
+    },
+    {
+     "label": "모름·무응답",
+     "value": 5.1
+    }
+   ]
+  },
+  {
+   "topic": "선거·인물",
+   "question": "총선 정당 후보 투표 의향",
+   "pollster": "여론조사꽃 (ARS)",
+   "start": "2026-12-25",
+   "end": "2026-12-26",
+   "n": 1009,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19693",
+   "nttId": "19693",
+   "results": [
+    {
+     "label": "더불어민주당",
+     "value": 30.4
+    },
+    {
+     "label": "국민의힘",
+     "value": 46.0
+    },
+    {
+     "label": "조국혁신당",
+     "value": 9.1
+    },
+    {
+     "label": "진보당",
+     "value": 1.1
+    },
+    {
+     "label": "개혁신당",
+     "value": 3.2
+    },
+    {
+     "label": "기타 정당·무소속",
+     "value": 4.8
+    },
+    {
+     "label": "투표할 후보 없음",
+     "value": 4.5
+    },
+    {
+     "label": "모름·무응답",
+     "value": 1.1
+    }
+   ],
+   "note": "내일 국회의원 선거라면; 반올림으로 합 100.2"
+  },
+  {
+   "topic": "경제",
+   "question": "내년 가정 경제 상황 전망",
+   "pollster": "여론조사꽃 (ARS)",
+   "start": "2026-12-25",
+   "end": "2026-12-26",
+   "n": 1009,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19693",
+   "nttId": "19693",
+   "results": [
+    {
+     "label": "좋아질 것",
+     "value": 19.8
+    },
+    {
+     "label": "나빠질 것",
+     "value": 47.0
+    },
+    {
+     "label": "이전과 비슷",
+     "value": 28.2
+    },
+    {
+     "label": "모름·무응답",
+     "value": 5.1
+    }
+   ],
+   "note": "반올림으로 합 100.1"
+  },
+  {
+   "topic": "사법·정치",
+   "question": "조희대 대법원장 탄핵",
+   "pollster": "여론조사꽃 (ARS)",
+   "start": "2026-12-25",
+   "end": "2026-12-26",
+   "n": 1009,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19693",
+   "nttId": "19693",
+   "results": [
+    {
+     "label": "찬성",
+     "value": 40.4
+    },
+    {
+     "label": "반대",
+     "value": 55.5
+    },
+    {
+     "label": "모름·무응답",
+     "value": 4.1
+    }
+   ]
   }
  ],
  "issues_checked": [
@@ -91318,6 +91519,8 @@
   "19687",
   "19689",
   "19690",
-  "19691"
+  "19691",
+  "19694",
+  "19693"
  ]
 }
