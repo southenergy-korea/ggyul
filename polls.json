@@ -91425,6 +91425,255 @@
      "value": 3.0
     }
    ]
+  },
+  {
+   "topic": "사법·정치",
+   "question": "조희대 탄핵 비판 대학생 집회 공감도",
+   "pollster": "한길리서치",
+   "start": "2026-12-27",
+   "end": "2026-12-28",
+   "n": 1002,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19696",
+   "nttId": "19696",
+   "results": [
+    {
+     "label": "공감(계)",
+     "value": 63.0
+    },
+    {
+     "label": "비공감(계)",
+     "value": 34.9
+    },
+    {
+     "label": "모름·무응답",
+     "value": 2.1
+    }
+   ]
+  },
+  {
+   "topic": "선거·인물",
+   "question": "차기 대통령 적합도",
+   "pollster": "조원씨앤아이",
+   "start": "2026-12-26",
+   "end": "2026-12-28",
+   "n": 2001,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19697",
+   "nttId": "19697",
+   "results": [
+    {
+     "label": "오세훈",
+     "value": 23.2
+    },
+    {
+     "label": "장동혁",
+     "value": 13.0
+    },
+    {
+     "label": "한동훈",
+     "value": 12.3
+    },
+    {
+     "label": "김민석",
+     "value": 9.5
+    },
+    {
+     "label": "조국",
+     "value": 8.5
+    },
+    {
+     "label": "송영길",
+     "value": 5.4
+    },
+    {
+     "label": "그 외",
+     "value": 14.6
+    },
+    {
+     "label": "없음",
+     "value": 10.3
+    },
+    {
+     "label": "모름·무응답",
+     "value": 3.1
+    }
+   ],
+   "note": "그 외 = 김부겸 3.9 + 정청래 3.9 + 이준석 2.5 + 그 외 인물 4.3"
+  },
+  {
+   "topic": "국정운영",
+   "question": "공공기관 지방 이전 계획 찬반",
+   "pollster": "조원씨앤아이",
+   "start": "2026-12-26",
+   "end": "2026-12-28",
+   "n": 2001,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19697",
+   "nttId": "19697",
+   "results": [
+    {
+     "label": "찬성(계)",
+     "value": 47.1
+    },
+    {
+     "label": "반대(계)",
+     "value": 47.1
+    },
+    {
+     "label": "모름·무응답",
+     "value": 5.8
+    }
+   ]
+  },
+  {
+   "topic": "사법·정치",
+   "question": "대법원장 탄핵소추 처리 방향",
+   "pollster": "조원씨앤아이",
+   "start": "2026-12-26",
+   "end": "2026-12-28",
+   "n": 2001,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19697",
+   "nttId": "19697",
+   "results": [
+    {
+     "label": "소추 철회해야",
+     "value": 58.6
+    },
+    {
+     "label": "유지·헌재 심판 받아야",
+     "value": 39.0
+    },
+    {
+     "label": "모름·무응답",
+     "value": 2.3
+    }
+   ]
+  },
+  {
+   "topic": "사법·정치",
+   "question": "대법원장 탄핵심판 결정 방향",
+   "pollster": "조원씨앤아이",
+   "start": "2026-12-26",
+   "end": "2026-12-28",
+   "n": 2001,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19697",
+   "nttId": "19697",
+   "results": [
+    {
+     "label": "기각(직 유지)",
+     "value": 59.5
+    },
+    {
+     "label": "인용(파면)",
+     "value": 36.6
+    },
+    {
+     "label": "모름·무응답",
+     "value": 3.9
+    }
+   ]
+  },
+  {
+   "topic": "사법·정치",
+   "question": "조희대 탄핵 비판 대학가 움직임 공감도",
+   "pollster": "조원씨앤아이",
+   "start": "2026-12-26",
+   "end": "2026-12-28",
+   "n": 2001,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19697",
+   "nttId": "19697",
+   "results": [
+    {
+     "label": "공감(계)",
+     "value": 64.8
+    },
+    {
+     "label": "비공감(계)",
+     "value": 34.1
+    },
+    {
+     "label": "모름·무응답",
+     "value": 1.1
+    }
+   ]
+  },
+  {
+   "topic": "경제",
+   "question": "내년도 경제 상황 전망",
+   "pollster": "조원씨앤아이",
+   "start": "2026-12-26",
+   "end": "2026-12-28",
+   "n": 2001,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19697",
+   "nttId": "19697",
+   "results": [
+    {
+     "label": "좋아질 것",
+     "value": 19.2
+    },
+    {
+     "label": "비슷할 것",
+     "value": 23.3
+    },
+    {
+     "label": "나빠질 것",
+     "value": 53.6
+    },
+    {
+     "label": "모름·무응답",
+     "value": 3.9
+    }
+   ]
+  },
+  {
+   "topic": "국정운영",
+   "question": "내년도 국정운영 최우선 과제",
+   "pollster": "조원씨앤아이",
+   "start": "2026-12-26",
+   "end": "2026-12-28",
+   "n": 2001,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19697",
+   "nttId": "19697",
+   "results": [
+    {
+     "label": "민생경제 활성화",
+     "value": 37.7
+    },
+    {
+     "label": "외교·통상·안보",
+     "value": 14.6
+    },
+    {
+     "label": "부동산·주거비 안정",
+     "value": 13.2
+    },
+    {
+     "label": "사회통합·소통",
+     "value": 13.2
+    },
+    {
+     "label": "AI 등 미래산업 육성",
+     "value": 8.9
+    },
+    {
+     "label": "저출생·고령화 대응",
+     "value": 5.4
+    },
+    {
+     "label": "기타",
+     "value": 3.5
+    },
+    {
+     "label": "모름·무응답",
+     "value": 3.5
+    }
+   ]
   }
  ],
  "issues_checked": [
@@ -92131,6 +92380,8 @@
   "19691",
   "19694",
   "19693",
-  "19695"
+  "19695",
+  "19696",
+  "19697"
  ]
 }
