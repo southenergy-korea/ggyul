@@ -91936,6 +91936,338 @@
      "value": 3.5
     }
    ]
+  },
+  {
+   "topic": "선거·인물",
+   "question": "차기 대통령 적합도",
+   "pollster": "코리아정보리서치",
+   "start": "2026-12-28",
+   "end": "2026-12-29",
+   "n": 1003,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19704",
+   "nttId": "19704",
+   "results": [
+    {
+     "label": "오세훈",
+     "value": 23.4
+    },
+    {
+     "label": "한동훈",
+     "value": 12.6
+    },
+    {
+     "label": "장동혁",
+     "value": 10.8
+    },
+    {
+     "label": "김민석",
+     "value": 10.5
+    },
+    {
+     "label": "조국",
+     "value": 7.7
+    },
+    {
+     "label": "정청래",
+     "value": 5.8
+    },
+    {
+     "label": "그 외",
+     "value": 7.0
+    },
+    {
+     "label": "없음",
+     "value": 17.0
+    },
+    {
+     "label": "모름·무응답",
+     "value": 5.2
+    }
+   ],
+   "note": "그 외 = 이진숙 4.9 + 서영교 2.1"
+  },
+  {
+   "topic": "선거·인물",
+   "question": "차기 대통령 적합도 (범여권)",
+   "pollster": "코리아정보리서치",
+   "start": "2026-12-28",
+   "end": "2026-12-29",
+   "n": 1003,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19704",
+   "nttId": "19704",
+   "results": [
+    {
+     "label": "김민석",
+     "value": 11.0
+    },
+    {
+     "label": "김부겸",
+     "value": 8.6
+    },
+    {
+     "label": "서영교",
+     "value": 2.3
+    },
+    {
+     "label": "정청래",
+     "value": 8.0
+    },
+    {
+     "label": "조국",
+     "value": 7.0
+    },
+    {
+     "label": "없음",
+     "value": 52.3
+    },
+    {
+     "label": "모름·무응답",
+     "value": 10.8
+    }
+   ]
+  },
+  {
+   "topic": "선거·인물",
+   "question": "차기 대통령 적합도 (범야권)",
+   "pollster": "코리아정보리서치",
+   "start": "2026-12-28",
+   "end": "2026-12-29",
+   "n": 1003,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19704",
+   "nttId": "19704",
+   "results": [
+    {
+     "label": "오세훈",
+     "value": 24.6
+    },
+    {
+     "label": "한동훈",
+     "value": 15.4
+    },
+    {
+     "label": "장동혁",
+     "value": 13.3
+    },
+    {
+     "label": "이진숙",
+     "value": 8.2
+    },
+    {
+     "label": "나경원",
+     "value": 2.1
+    },
+    {
+     "label": "없음",
+     "value": 31.0
+    },
+    {
+     "label": "모름·무응답",
+     "value": 5.4
+    }
+   ]
+  },
+  {
+   "topic": "사법·정치",
+   "question": "조희대 탄핵 비판 대학가 움직임 공감도",
+   "pollster": "코리아정보리서치",
+   "start": "2026-12-28",
+   "end": "2026-12-29",
+   "n": 1003,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19704",
+   "nttId": "19704",
+   "results": [
+    {
+     "label": "공감(계)",
+     "value": 65.1
+    },
+    {
+     "label": "비공감(계)",
+     "value": 32.4
+    },
+    {
+     "label": "모름·무응답",
+     "value": 2.5
+    }
+   ]
+  },
+  {
+   "topic": "정당",
+   "question": "김민석 민주당 대표 직무수행 평가",
+   "pollster": "코리아정보리서치",
+   "start": "2026-12-28",
+   "end": "2026-12-29",
+   "n": 1003,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19704",
+   "nttId": "19704",
+   "results": [
+    {
+     "label": "긍정(계)",
+     "value": 21.8
+    },
+    {
+     "label": "부정(계)",
+     "value": 72.1
+    },
+    {
+     "label": "모름·무응답",
+     "value": 6.1
+    }
+   ]
+  },
+  {
+   "topic": "정당",
+   "question": "장동혁 국민의힘 대표 직무수행 평가",
+   "pollster": "코리아정보리서치",
+   "start": "2026-12-28",
+   "end": "2026-12-29",
+   "n": 1003,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19704",
+   "nttId": "19704",
+   "results": [
+    {
+     "label": "긍정(계)",
+     "value": 32.3
+    },
+    {
+     "label": "부정(계)",
+     "value": 61.6
+    },
+    {
+     "label": "모름·무응답",
+     "value": 6.1
+    }
+   ]
+  },
+  {
+   "topic": "선거·인물",
+   "question": "2028년 총선 여야 힘 실어주기",
+   "pollster": "리얼미터",
+   "start": "2026-12-28",
+   "end": "2026-12-29",
+   "n": 1009,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19702",
+   "nttId": "19702",
+   "results": [
+    {
+     "label": "정부 안정 위해 민주당",
+     "value": 29.0
+    },
+    {
+     "label": "정부 견제 위해 야당",
+     "value": 64.7
+    },
+    {
+     "label": "모름·무응답",
+     "value": 6.3
+    }
+   ]
+  },
+  {
+   "topic": "사법·정치",
+   "question": "조희대 대법원장 탄핵",
+   "pollster": "리얼미터",
+   "start": "2026-12-28",
+   "end": "2026-12-29",
+   "n": 1009,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19702",
+   "nttId": "19702",
+   "results": [
+    {
+     "label": "찬성(계)",
+     "value": 34.3
+    },
+    {
+     "label": "반대(계)",
+     "value": 63.8
+    },
+    {
+     "label": "모름·무응답",
+     "value": 1.9
+    }
+   ]
+  },
+  {
+   "topic": "사법·정치",
+   "question": "조희대 탄핵심판 결정 방향",
+   "pollster": "리얼미터",
+   "start": "2026-12-28",
+   "end": "2026-12-29",
+   "n": 1009,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19702",
+   "nttId": "19702",
+   "results": [
+    {
+     "label": "인용·파면",
+     "value": 33.0
+    },
+    {
+     "label": "기각·복귀",
+     "value": 63.0
+    },
+    {
+     "label": "모름·무응답",
+     "value": 4.0
+    }
+   ]
+  },
+  {
+   "topic": "사법·정치",
+   "question": "조희대 탄핵소추 철회 주장 공감도",
+   "pollster": "리얼미터",
+   "start": "2026-12-28",
+   "end": "2026-12-29",
+   "n": 1009,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19702",
+   "nttId": "19702",
+   "results": [
+    {
+     "label": "공감(계)",
+     "value": 56.4
+    },
+    {
+     "label": "비공감(계)",
+     "value": 37.6
+    },
+    {
+     "label": "모름·무응답",
+     "value": 6.0
+    }
+   ]
+  },
+  {
+   "topic": "사법·정치",
+   "question": "대학생 정치적 의사표현 지지도",
+   "pollster": "리얼미터",
+   "start": "2026-12-28",
+   "end": "2026-12-29",
+   "n": 1009,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19702",
+   "nttId": "19702",
+   "results": [
+    {
+     "label": "지지(계)",
+     "value": 68.8
+    },
+    {
+     "label": "비지지(계)",
+     "value": 29.9
+    },
+    {
+     "label": "모름·무응답",
+     "value": 1.3
+    }
+   ]
   }
  ],
  "issues_checked": [
@@ -92644,6 +92976,8 @@
   "19693",
   "19695",
   "19696",
-  "19697"
+  "19697",
+  "19704",
+  "19702"
  ]
 }
