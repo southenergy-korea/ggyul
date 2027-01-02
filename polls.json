@@ -93757,6 +93757,280 @@
     }
    ],
    "note": "그 외 = 박근혜 3.0 + 문재인 2.7 + 김영삼 1.6"
+  },
+  {
+   "topic": "사법·정치",
+   "question": "조희대 대법원장 탄핵",
+   "pollster": "엠브레인퍼블릭",
+   "start": "2026-12-29",
+   "end": "2026-12-31",
+   "n": 1000,
+   "method": "전화면접",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19713",
+   "nttId": "19713",
+   "results": [
+    {
+     "label": "찬성",
+     "value": 33
+    },
+    {
+     "label": "반대",
+     "value": 59
+    },
+    {
+     "label": "모름·무응답",
+     "value": 8
+    }
+   ]
+  },
+  {
+   "topic": "국정운영",
+   "question": "한준호 행안부 장관 임명",
+   "pollster": "엠브레인퍼블릭",
+   "start": "2026-12-29",
+   "end": "2026-12-31",
+   "n": 1000,
+   "method": "전화면접",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19713",
+   "nttId": "19713",
+   "results": [
+    {
+     "label": "적절했다",
+     "value": 16
+    },
+    {
+     "label": "적절하지 않다",
+     "value": 70
+    },
+    {
+     "label": "모름·무응답",
+     "value": 14
+    }
+   ]
+  },
+  {
+   "topic": "경제",
+   "question": "K-보너스·국민배당 지급",
+   "pollster": "엠브레인퍼블릭",
+   "start": "2026-12-29",
+   "end": "2026-12-31",
+   "n": 1000,
+   "method": "전화면접",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19713",
+   "nttId": "19713",
+   "results": [
+    {
+     "label": "긍정적",
+     "value": 31
+    },
+    {
+     "label": "부정적(포퓰리즘)",
+     "value": 63
+    },
+    {
+     "label": "모름·무응답",
+     "value": 6
+    }
+   ]
+  },
+  {
+   "topic": "사회",
+   "question": "65세 정년 연장 추진 방안",
+   "pollster": "엠브레인퍼블릭",
+   "start": "2026-12-29",
+   "end": "2026-12-31",
+   "n": 1000,
+   "method": "전화면접",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19713",
+   "nttId": "19713",
+   "results": [
+    {
+     "label": "즉시 도입",
+     "value": 18
+    },
+    {
+     "label": "단계적 도입",
+     "value": 43
+    },
+    {
+     "label": "임금체계 개편 후 도입",
+     "value": 23
+    },
+    {
+     "label": "반대",
+     "value": 11
+    },
+    {
+     "label": "모름·무응답",
+     "value": 5
+    }
+   ]
+  },
+  {
+   "topic": "국정운영",
+   "question": "공공기관 이전 평가",
+   "pollster": "엠브레인퍼블릭",
+   "start": "2026-12-29",
+   "end": "2026-12-31",
+   "n": 1000,
+   "method": "전화면접",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19713",
+   "nttId": "19713",
+   "results": [
+    {
+     "label": "긍정(계)",
+     "value": 53
+    },
+    {
+     "label": "부정(계)",
+     "value": 40
+    },
+    {
+     "label": "모름·무응답",
+     "value": 7
+    }
+   ]
+  },
+  {
+   "topic": "경제",
+   "question": "경제상황 중 가장 중요한 것",
+   "pollster": "엠브레인퍼블릭",
+   "start": "2026-12-29",
+   "end": "2026-12-31",
+   "n": 1000,
+   "method": "전화면접",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19713",
+   "nttId": "19713",
+   "results": [
+    {
+     "label": "물가 안정",
+     "value": 25
+    },
+    {
+     "label": "부동산·주거 안정",
+     "value": 17
+    },
+    {
+     "label": "자영업·소상공인 지원",
+     "value": 17
+    },
+    {
+     "label": "일자리·고용안정",
+     "value": 17
+    },
+    {
+     "label": "가계부채·금리 부담",
+     "value": 9
+    },
+    {
+     "label": "수출·신산업 투자",
+     "value": 7
+    },
+    {
+     "label": "주식·자산시장 활성화",
+     "value": 4
+    },
+    {
+     "label": "모름·무응답",
+     "value": 4
+    }
+   ]
+  },
+  {
+   "topic": "경제",
+   "question": "2027 주식시장 전망",
+   "pollster": "엠브레인퍼블릭",
+   "start": "2026-12-29",
+   "end": "2026-12-31",
+   "n": 1000,
+   "method": "전화면접",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19713",
+   "nttId": "19713",
+   "results": [
+    {
+     "label": "좋아질 것",
+     "value": 24
+    },
+    {
+     "label": "비슷할 것",
+     "value": 33
+    },
+    {
+     "label": "나빠질 것",
+     "value": 32
+    },
+    {
+     "label": "모름·무응답",
+     "value": 11
+    }
+   ],
+   "note": "좋아질 것 = 매우 3 + 다소 21, 나빠질 것 = 다소 23 + 매우 9"
+  },
+  {
+   "topic": "사회",
+   "question": "한국사회 가장 심각한 갈등",
+   "pollster": "엠브레인퍼블릭",
+   "start": "2026-12-29",
+   "end": "2026-12-31",
+   "n": 1000,
+   "method": "전화면접",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19713",
+   "nttId": "19713",
+   "results": [
+    {
+     "label": "이념",
+     "value": 42
+    },
+    {
+     "label": "빈부",
+     "value": 18
+    },
+    {
+     "label": "세대",
+     "value": 13
+    },
+    {
+     "label": "지역",
+     "value": 12
+    },
+    {
+     "label": "젠더",
+     "value": 5
+    },
+    {
+     "label": "기타",
+     "value": 5
+    },
+    {
+     "label": "모름·무응답",
+     "value": 5
+    }
+   ]
+  },
+  {
+   "topic": "선거·인물",
+   "question": "2028 총선 인식",
+   "pollster": "엠브레인퍼블릭",
+   "start": "2026-12-29",
+   "end": "2026-12-31",
+   "n": 1000,
+   "method": "전화면접",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19713",
+   "nttId": "19713",
+   "results": [
+    {
+     "label": "여당 승리가 좋다",
+     "value": 34
+    },
+    {
+     "label": "야당 승리가 좋다",
+     "value": 56
+    },
+    {
+     "label": "모름·무응답",
+     "value": 10
+    }
+   ]
   }
  ],
  "issues_checked": [
@@ -94471,6 +94745,7 @@
   "19707",
   "19708",
   "19706",
-  "19714"
+  "19714",
+  "19713"
  ]
 }
