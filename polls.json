@@ -93033,6 +93033,597 @@
      "value": 4.3
     }
    ]
+  },
+  {
+   "topic": "선거·인물",
+   "question": "차기 대선주자 적합도 (전체)",
+   "pollster": "케이스탯리서치",
+   "start": "2026-12-27",
+   "end": "2026-12-29",
+   "n": 1002,
+   "method": "전화면접",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19708",
+   "nttId": "19708",
+   "results": [
+    {
+     "label": "오세훈",
+     "value": 23
+    },
+    {
+     "label": "한동훈",
+     "value": 10
+    },
+    {
+     "label": "장동혁",
+     "value": 7
+    },
+    {
+     "label": "강훈식",
+     "value": 6
+    },
+    {
+     "label": "조국",
+     "value": 5
+    },
+    {
+     "label": "김민석",
+     "value": 5
+    },
+    {
+     "label": "그 외",
+     "value": 6
+    },
+    {
+     "label": "적합 인물 없음",
+     "value": 32
+    },
+    {
+     "label": "모름·무응답",
+     "value": 6
+    }
+   ],
+   "note": "그 외 = 정청래 3 + 이준석 2 + 기타 1"
+  },
+  {
+   "topic": "선거·인물",
+   "question": "차기 대선주자 적합도 (범여권)",
+   "pollster": "케이스탯리서치",
+   "start": "2026-12-27",
+   "end": "2026-12-29",
+   "n": 1002,
+   "method": "전화면접",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19708",
+   "nttId": "19708",
+   "results": [
+    {
+     "label": "김부겸",
+     "value": 8
+    },
+    {
+     "label": "강훈식",
+     "value": 8
+    },
+    {
+     "label": "정청래",
+     "value": 5
+    },
+    {
+     "label": "김민석",
+     "value": 5
+    },
+    {
+     "label": "조국",
+     "value": 5
+    },
+    {
+     "label": "추미애",
+     "value": 3
+    },
+    {
+     "label": "그 외",
+     "value": 4
+    },
+    {
+     "label": "적합 인물 없음",
+     "value": 53
+    },
+    {
+     "label": "모름·무응답",
+     "value": 8
+    }
+   ],
+   "note": "그 외 = 송영길 3 + 기타 1"
+  },
+  {
+   "topic": "선거·인물",
+   "question": "차기 대선주자 적합도 (범야권)",
+   "pollster": "케이스탯리서치",
+   "start": "2026-12-27",
+   "end": "2026-12-29",
+   "n": 1002,
+   "method": "전화면접",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19708",
+   "nttId": "19708",
+   "results": [
+    {
+     "label": "오세훈",
+     "value": 25
+    },
+    {
+     "label": "한동훈",
+     "value": 12
+    },
+    {
+     "label": "장동혁",
+     "value": 7
+    },
+    {
+     "label": "이진숙",
+     "value": 3
+    },
+    {
+     "label": "이준석",
+     "value": 3
+    },
+    {
+     "label": "안철수",
+     "value": 3
+    },
+    {
+     "label": "그 외",
+     "value": 2
+    },
+    {
+     "label": "적합 인물 없음",
+     "value": 40
+    },
+    {
+     "label": "모름·무응답",
+     "value": 5
+    }
+   ],
+   "note": "그 외 = 나경원 1 + 기타 1"
+  },
+  {
+   "topic": "정당",
+   "question": "김민석 민주당 대표 직무수행 평가",
+   "pollster": "케이스탯리서치",
+   "start": "2026-12-27",
+   "end": "2026-12-29",
+   "n": 1002,
+   "method": "전화면접",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19708",
+   "nttId": "19708",
+   "results": [
+    {
+     "label": "잘하고 있다",
+     "value": 22
+    },
+    {
+     "label": "잘못하고 있다",
+     "value": 69
+    },
+    {
+     "label": "모름·무응답",
+     "value": 10
+    }
+   ],
+   "note": "4점 척도 합계"
+  },
+  {
+   "topic": "정당",
+   "question": "장동혁 국민의힘 대표 직무수행 평가",
+   "pollster": "케이스탯리서치",
+   "start": "2026-12-27",
+   "end": "2026-12-29",
+   "n": 1002,
+   "method": "전화면접",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19708",
+   "nttId": "19708",
+   "results": [
+    {
+     "label": "잘하고 있다",
+     "value": 24
+    },
+    {
+     "label": "잘못하고 있다",
+     "value": 66
+    },
+    {
+     "label": "모름·무응답",
+     "value": 10
+    }
+   ],
+   "note": "4점 척도 합계"
+  },
+  {
+   "topic": "선거·인물",
+   "question": "2028 총선 인식 (여당 힘 vs 야당 견제)",
+   "pollster": "케이스탯리서치",
+   "start": "2026-12-27",
+   "end": "2026-12-29",
+   "n": 1002,
+   "method": "전화면접",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19708",
+   "nttId": "19708",
+   "results": [
+    {
+     "label": "여당에 힘 실어줘야",
+     "value": 39
+    },
+    {
+     "label": "야당에 힘 실어줘야",
+     "value": 50
+    },
+    {
+     "label": "모름·무응답",
+     "value": 11
+    }
+   ]
+  },
+  {
+   "topic": "사법·정치",
+   "question": "조희대 대법원장 탄핵 찬반",
+   "pollster": "케이스탯리서치",
+   "start": "2026-12-27",
+   "end": "2026-12-29",
+   "n": 1002,
+   "method": "전화면접",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19708",
+   "nttId": "19708",
+   "results": [
+    {
+     "label": "찬성(계)",
+     "value": 36
+    },
+    {
+     "label": "반대(계)",
+     "value": 58
+    },
+    {
+     "label": "모름·무응답",
+     "value": 6
+    }
+   ],
+   "note": "4점 척도 합계"
+  },
+  {
+   "topic": "경제",
+   "question": "한국은행 세종 이전 대상 포함 평가",
+   "pollster": "케이스탯리서치",
+   "start": "2026-12-27",
+   "end": "2026-12-29",
+   "n": 1002,
+   "method": "전화면접",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19708",
+   "nttId": "19708",
+   "results": [
+    {
+     "label": "잘했다(계)",
+     "value": 41
+    },
+    {
+     "label": "잘못했다(계)",
+     "value": 48
+    },
+    {
+     "label": "모름·무응답",
+     "value": 12
+    }
+   ],
+   "note": "4점 척도 합계, 반올림으로 합 101"
+  },
+  {
+   "topic": "경제",
+   "question": "K-보너스 지급 찬반",
+   "pollster": "케이스탯리서치",
+   "start": "2026-12-27",
+   "end": "2026-12-29",
+   "n": 1002,
+   "method": "전화면접",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19708",
+   "nttId": "19708",
+   "results": [
+    {
+     "label": "찬성",
+     "value": 27
+    },
+    {
+     "label": "반대",
+     "value": 66
+    },
+    {
+     "label": "모름·무응답",
+     "value": 6
+    }
+   ]
+  },
+  {
+   "topic": "국정운영",
+   "question": "한준호 행안부 장관 거취",
+   "pollster": "케이스탯리서치",
+   "start": "2026-12-27",
+   "end": "2026-12-29",
+   "n": 1002,
+   "method": "전화면접",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19708",
+   "nttId": "19708",
+   "results": [
+    {
+     "label": "계속 수행해야",
+     "value": 28
+    },
+    {
+     "label": "사퇴해야",
+     "value": 65
+    },
+    {
+     "label": "모름·무응답",
+     "value": 6
+    }
+   ]
+  },
+  {
+   "topic": "선거·인물",
+   "question": "2028 총선 여당·야당 당선 의견",
+   "pollster": "에이스리서치",
+   "start": "2026-12-28",
+   "end": "2026-12-29",
+   "n": 1002,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19706",
+   "nttId": "19706",
+   "results": [
+    {
+     "label": "여당 후보 더 당선(국정 안정)",
+     "value": 35.8
+    },
+    {
+     "label": "야당 후보 더 당선(정부 견제)",
+     "value": 54.3
+    },
+    {
+     "label": "모름·무응답",
+     "value": 9.8
+    }
+   ]
+  },
+  {
+   "topic": "선거·인물",
+   "question": "차기 대통령 적합도",
+   "pollster": "에이스리서치",
+   "start": "2026-12-28",
+   "end": "2026-12-29",
+   "n": 1002,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19706",
+   "nttId": "19706",
+   "results": [
+    {
+     "label": "오세훈",
+     "value": 20.3
+    },
+    {
+     "label": "한동훈",
+     "value": 14.2
+    },
+    {
+     "label": "장동혁",
+     "value": 11.6
+    },
+    {
+     "label": "김민석",
+     "value": 10.0
+    },
+    {
+     "label": "강훈식",
+     "value": 8.6
+    },
+    {
+     "label": "조국",
+     "value": 8.6
+    },
+    {
+     "label": "그 외",
+     "value": 14.8
+    },
+    {
+     "label": "없음",
+     "value": 8.0
+    },
+    {
+     "label": "모름·무응답",
+     "value": 4.2
+    }
+   ],
+   "note": "그 외 = 정청래 3.9 + 이진숙 3.6 + 추미애 3.1 + 이준석 2.5 + 기타 1.7"
+  },
+  {
+   "topic": "사법·정치",
+   "question": "조희대 대법원장 탄핵심판 결정",
+   "pollster": "에이스리서치",
+   "start": "2026-12-28",
+   "end": "2026-12-29",
+   "n": 1002,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19706",
+   "nttId": "19706",
+   "results": [
+    {
+     "label": "인용·파면해야",
+     "value": 39.3
+    },
+    {
+     "label": "기각·복귀시켜야",
+     "value": 58.4
+    },
+    {
+     "label": "모름·무응답",
+     "value": 2.3
+    }
+   ]
+  },
+  {
+   "topic": "경제",
+   "question": "한국은행 세종시 이전 찬반",
+   "pollster": "에이스리서치",
+   "start": "2026-12-28",
+   "end": "2026-12-29",
+   "n": 1002,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19706",
+   "nttId": "19706",
+   "results": [
+    {
+     "label": "찬성",
+     "value": 41.4
+    },
+    {
+     "label": "반대",
+     "value": 51.3
+    },
+    {
+     "label": "모름·무응답",
+     "value": 7.3
+    }
+   ]
+  },
+  {
+   "topic": "사회",
+   "question": "2027년 새해 가장 바라는 것",
+   "pollster": "에이스리서치",
+   "start": "2026-12-28",
+   "end": "2026-12-29",
+   "n": 1002,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19706",
+   "nttId": "19706",
+   "results": [
+    {
+     "label": "생활물가 안정",
+     "value": 24.4
+    },
+    {
+     "label": "정치 안정·여야 협력",
+     "value": 20.4
+    },
+    {
+     "label": "부동산 가격·주거 안정",
+     "value": 17.1
+    },
+    {
+     "label": "일자리 확대·고용 안정",
+     "value": 16.3
+    },
+    {
+     "label": "주식시장 안정·개인투자자 보호",
+     "value": 12.1
+    },
+    {
+     "label": "저출생 대응·의료복지 강화",
+     "value": 7.2
+    },
+    {
+     "label": "모름·무응답",
+     "value": 2.5
+    }
+   ]
+  },
+  {
+   "topic": "사법·정치",
+   "question": "헌재 대법원장 탄핵심판 결정",
+   "pollster": "리서치뷰",
+   "start": "2026-12-29",
+   "end": "2026-12-31",
+   "n": 1000,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19714",
+   "nttId": "19714",
+   "results": [
+    {
+     "label": "탄핵 인용",
+     "value": 35.9
+    },
+    {
+     "label": "탄핵 기각",
+     "value": 61.2
+    },
+    {
+     "label": "모름·기타",
+     "value": 2.9
+    }
+   ]
+  },
+  {
+   "topic": "선거·인물",
+   "question": "2028 총선 프레임 공감도",
+   "pollster": "리서치뷰",
+   "start": "2026-12-29",
+   "end": "2026-12-31",
+   "n": 1000,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19714",
+   "nttId": "19714",
+   "results": [
+    {
+     "label": "정부·여당 지원론",
+     "value": 30.7
+    },
+    {
+     "label": "정부·여당 심판론",
+     "value": 59.8
+    },
+    {
+     "label": "모름·기타",
+     "value": 9.5
+    }
+   ]
+  },
+  {
+   "topic": "선거·인물",
+   "question": "전·현직 대통령 호감도",
+   "pollster": "리서치뷰",
+   "start": "2026-12-29",
+   "end": "2026-12-31",
+   "n": 1000,
+   "method": "무선ARS",
+   "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?menuNo=200467&nttId=19714",
+   "nttId": "19714",
+   "results": [
+    {
+     "label": "박정희",
+     "value": 33.9
+    },
+    {
+     "label": "이재명",
+     "value": 18.9
+    },
+    {
+     "label": "노무현",
+     "value": 14.6
+    },
+    {
+     "label": "윤석열",
+     "value": 8.4
+    },
+    {
+     "label": "이명박",
+     "value": 8.4
+    },
+    {
+     "label": "김대중",
+     "value": 6.1
+    },
+    {
+     "label": "그 외",
+     "value": 7.3
+    },
+    {
+     "label": "모름·기타",
+     "value": 2.4
+    }
+   ],
+   "note": "그 외 = 박근혜 3.0 + 문재인 2.7 + 김영삼 1.6"
   }
  ],
  "issues_checked": [
@@ -93744,6 +94335,9 @@
   "19697",
   "19704",
   "19702",
-  "19707"
+  "19707",
+  "19708",
+  "19706",
+  "19714"
  ]
 }
